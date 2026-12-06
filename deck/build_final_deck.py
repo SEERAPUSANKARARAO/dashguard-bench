@@ -57,6 +57,7 @@ INPUTS = json.loads(_INPUTS_PATH.read_text(encoding="utf-8")) if _INPUTS_PATH.ex
 TEAM_NAME = (INPUTS.get("team_name") or "DashGuard Bench").strip()
 TEAM_NAME_CONFIRMED = bool(INPUTS.get("team_name_confirmed"))
 VIDEO_LINK = (INPUTS.get("video_link") or "").strip()
+REPO_URL = (INPUTS.get("repo_url") or "").strip()
 VIDEO_FILE = (INPUTS.get("video_file") or "").strip()
 _REVIEW_COLS = ("question_clear(y/n)", "evidence_sufficient(y/n)", "answer_correct(y/n)")
 
@@ -87,10 +88,10 @@ else:
     REVIEW_SHORT = f"{REVIEW_DONE} of {REVIEW_TOTAL} tasks reviewed by the team ({REVIEW_FLAGGED} flagged)"
     REVIEW_ROW = f"Human review by the team: {REVIEW_DONE} of {REVIEW_TOTAL} tasks reviewed, {REVIEW_FLAGGED} flagged (sheets in runs/*/human_review)."
 VIDEO_PRESENT = bool(VIDEO_LINK) or bool(VIDEO_FILE and (ROOT / VIDEO_FILE).exists())
+_VOICE = "subtitles and an AI voice-over from ElevenLabs" if "voiced" in VIDEO_FILE else "subtitles, no voice-over"
 if VIDEO_LINK:
-    VIDEO_ROW = f"Video of the pipeline running end to end: {VIDEO_LINK} (script in docs/DEMO_SCRIPT.md)."
+    VIDEO_ROW = f"Captioned screen recording of a real run ({_VOICE}): {VIDEO_LINK}"
 elif VIDEO_PRESENT:
-    _VOICE = "subtitles and an AI voice-over from ElevenLabs" if "voiced" in VIDEO_FILE else "subtitles, no voice-over"
     VIDEO_ROW = (f"Captioned screen recording of a real run ({_VOICE}): {VIDEO_FILE} in the submission archive; "
                  "script in docs/DEMO_SCRIPT.md.")
 else:
@@ -736,7 +737,7 @@ s = T[9]
 set_heading(shape_by_id(s, 122), "Add as per the requirements of the hackathon:")
 rows = [
     ["Required deliverable", "Where it is"],
-    ["1  Runnable source code", "This repository with setup and run steps in README.md. docker build, then docker run --user, builds a 51-task demo, validates and reports it, and exits 0; the full test suite runs with make test (864 pass; 861 inside the image, see slide 18)."],
+    ["1  Runnable source code", "This repository" + (f" ({REPO_URL})" if REPO_URL else "") + ": setup and run steps in README.md. docker build + docker run --user runs a 51-task demo and exits 0; make test runs the full suite (864 pass; 861 inside the image, see slide 18)."],
     ["2  Sample outputs", "runs/full (296 tasks, 193 images) and runs/hard (151 tasks, 118 images): blind packs, model responses, scored results, HTML reports."],
     ["3  Validation evidence", "Per-run reports: 8 checks per task, mutation test (1,547 of 1,547 sampled mutants caught), rebuild check, failure cases, documented fixes. " + REVIEW_ROW],
     ["4  Technical explanation", "docs/TECHNICAL_EXPLANATION.md (design, assumptions, variation, validation argument, limits) and docs/DECLARATIONS.md (every tool and model)."],
