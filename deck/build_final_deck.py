@@ -966,25 +966,7 @@ notes(s, "Everything used is declared. No model generates, edits or checks any i
          "failed calls were being scored as wrong answers, so we added an error-rate and coverage check to the report and the Console, re-ran only the failed tasks with identical settings, "
          "and corrected every figure and document.")
 
-# ----------------------------------------------------------------------------- 19. Criteria + team
-s = clone_content_slide(prs, proto)
-new_heading(s, "Evidence mapped to the judging criteria")
-rows = [
-    ["Criterion (weight)", "Evidence", "Slides"],
-    ["Working implementation (25%)", f"Docker demo exits 0 with --user; one command per stage; {N_TESTS} tests pass (861 inside the image); same seed gives identical files in the pinned image", "5, 6, 10"],
-    ["Accuracy and validation (25%)", "Answers by construction, re-measured from the PNG by separate code; 447 of 447 tasks pass; 1,547 of 1,547 sampled mutants caught; internal audit found no blocking issue", "7, 13"],
-    ["Meaningful variation (20%)", "3 domains, 4 themes across two tiers, 5 faults plus clean, 12 probe types, paired twins, standard and hard tiers", "11, 12"],
-    ["Originality and engineering (15%)", "Reading versus auditing separated; vision need and false alarms measured; we stopped at the validator’s limit instead of shipping unverifiable tasks", "3, 16, 17"],
-    ["Practical impact and clarity (15%)", "Grounded in AWS’s published dashboard-failure data; six models compared on false alarms; limits stated on slide 18", "2, 15, 17, 18"],
-]
-table(s, 0.44, 1.25, [2.55, 5.57, 1.0], rows, 0.5, size=9, head_size=9.5, row_hs=[0.3, 0.5, 0.58, 0.5, 0.58, 0.5])
-strip = rect(s, 0.44, 4.32, XW, 0.74, TINT, LINE)
-rect(s, 0.44, 4.32, 0.06, 0.74, ORANGE)
-shape_text(strip, [P(("Still to do before submission (team): ", "m", BLUE_D),
-                     STRIP_TEXT,
-                     size=10, line=1.08)], anchor="m", margins=(0.2, 0.05, 0.12, 0.05))
-page_no(s, 19)
-notes(s, "Evidence mapped to the five weighted criteria, with the slide numbers where each is shown, and the three items that only the team can complete: the walkthrough video, the human-review verdicts and the final team name.")
+# (The former slide 19, "Evidence mapped to the judging criteria", was removed at the team's request on 6 Dec 2026.)
 
 # ============================================================================= Thank-you slide stays last
 lst = prs.slides._sldIdLst

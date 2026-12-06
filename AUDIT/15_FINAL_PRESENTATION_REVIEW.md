@@ -1,5 +1,7 @@
 # 15. Final presentation review (judge's read of `deck/DashGuard_Bench_Innodata_Final.pptx`)
 
+> **Update, 6 Dec 2026 (late evening):** at the team's request the former slide 19 ("Evidence mapped to the judging criteria", including its "still to do" strip) was removed. The final deck has 19 slides: slides 1 to 18 are unchanged and the Thank-you slide, formerly slide 20, is now slide 19. References below to "slide 19" and to a 20-slide deck describe the state at audit time.
+
 Date 2026-12-06. Reviewer stance: a hackathon judge who has the five weighted criteria, the Track 2 statement and 20 minutes, and who distrusts a polished deck. All 20 slides of the final PDF were looked at as images (slides 1, 10, 13, 14, 18, 19 again after the last rebuild); text overflow was checked with `deck/fitcheck.py` (one remaining flag, slide 1, is the template's own text box with a conservative font metric; the image shows the text fits). No score is given: the weights are published, the scoring rubric is not, and any number would be invented.
 
 ## 1. Format and compliance

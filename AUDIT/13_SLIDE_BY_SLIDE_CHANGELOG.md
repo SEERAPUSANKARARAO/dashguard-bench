@@ -1,5 +1,7 @@
 # 13. Slide-by-slide changelog
 
+> **Update, 6 Dec 2026 (late evening):** at the team's request the former slide 19 ("Evidence mapped to the judging criteria", including its "still to do" strip) was removed. The final deck has 19 slides: slides 1 to 18 are unchanged and the Thank-you slide, formerly slide 20, is now slide 19. References below to "slide 19" and to a 20-slide deck describe the state at audit time.
+
 Baseline: `deck/DashGuard_Bench_Innodata_Template.pptx` (20 slides, built by `deck/build_template_deck.py`, unchanged). Final: `deck/DashGuard_Bench_Innodata_Final.pptx` and `.pdf` (20 slides, built by `deck/build_final_deck.py`). Both sit on the organisers' Innodata x H2S template: backgrounds, headings, League Spartan fonts and the gradient bar are the template's own. Team name ("DashGuard Bench"), Track 2, leader and members are unchanged. Finding IDs refer to `03_PRESENTATION_CLAIM_AUDIT.csv`, `03b`, `04` to `07`, `10`.
 
 | Slide | Heading (template) | What changed | Why (finding) |
