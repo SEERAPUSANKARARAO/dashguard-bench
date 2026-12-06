@@ -1,0 +1,920 @@
+{
+ "generated": "2026-12-06",
+ "service": "ElevenLabs text-to-speech via the ElevenLabs MCP connector (creative_generate_speech)",
+ "model_id": "eleven_v4",
+ "voice": {
+  "voice_id": "gWtQcILcL6LhSLaUvZWx",
+  "name": "Karan - Calm and Authoritative",
+  "category": "professional (ElevenLabs voice library)"
+ },
+ "settings": "defaults (no voice_settings, no audio tags), one generation per cue, flow AROrzaKU2cjB5UHRA27A",
+ "note": "'text' is exactly what was sent to the service. The speech is synthetic (AI voice), not a human recording. A few cues are shorter than the burned-in caption so that the clip fits the caption's time slot; the numbers and limits are unchanged (see demo/voiceover/README.md).",
+ "cues": [
+  {
+   "cue": 1,
+   "file": "elevenlabs_raw/cue_01.mp3",
+   "text": "DashGuard Bench pipeline walkthrough, 6 December 2026. An automated recording of real runs, narrated by an ElevenLabs AI voice.",
+   "session_id": "rTUkn7wrYfWlbfT6ljRs",
+   "generation_id": "PJRFB9KMMV2eFzAlDNwh",
+   "credits": 127,
+   "chars": 127,
+   "takes": [
+    {
+     "take": 1,
+     "text": "DashGuard Bench pipeline walkthrough, 6 December 2026. An automated recording of real runs, narrated by an ElevenLabs AI voice.",
+     "session_id": "rTUkn7wrYfWlbfT6ljRs",
+     "generation_id": "PJRFB9KMMV2eFzAlDNwh",
+     "credits": 127,
+     "file": "elevenlabs_raw/cue_01.mp3",
+     "active": true
+    }
+   ],
+   "in_video": false,
+   "note": "Generated and kept for the record (credits were spent), but not used: the opening title card was cut from the video, so the video starts at cue 2."
+  },
+  {
+   "cue": 2,
+   "file": "elevenlabs_raw/cue_02.mp3",
+   "text": "A dashboard can load fine and still show wrong content. One AWS team logged 802 dashboard content failures in 30 days, fewer than 1 percent reported by users.",
+   "session_id": "24VFdeSpJmhf4gJsQWtB",
+   "generation_id": "onCygcJBGR76ntZnKgjC",
+   "credits": 158,
+   "chars": 158,
+   "takes": [
+    {
+     "take": 1,
+     "text": "A dashboard can load fine and still show wrong content. One AWS team logged 802 dashboard content failures in 30 days, fewer than 1 percent reported by users.",
+     "session_id": "24VFdeSpJmhf4gJsQWtB",
+     "generation_id": "onCygcJBGR76ntZnKgjC",
+     "credits": 158,
+     "file": "elevenlabs_raw/cue_02.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 3,
+   "file": "elevenlabs_raw/cue_03.mp3",
+   "text": "Their failures were permission, filter and rendering errors. Ours are synthetic stand-ins. Can frontier models find such faults, and where do they fail?",
+   "session_id": "2IhDtO8sHtB8QN4RD58I",
+   "generation_id": "30UfHmxVP5ttcAPJmd6P",
+   "credits": 152,
+   "chars": 152,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Their failures were permission, filter and rendering errors. Ours are synthetic stand-ins. Can frontier models find such faults, and where do they fail?",
+     "session_id": "2IhDtO8sHtB8QN4RD58I",
+     "generation_id": "30UfHmxVP5ttcAPJmd6P",
+     "credits": 152,
+     "file": "elevenlabs_raw/cue_03.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 4,
+   "file": "elevenlabs_raw/cue_04.mp3",
+   "text": "First, real commands: build, validate and evaluate a small dataset. Then the live Console on the frozen results. Then the honest limits.",
+   "session_id": "AO8uKGb2IsPZ23V5DGn4",
+   "generation_id": "w1Y5ZC7Ip9v6bVfZ2gbV",
+   "credits": 136,
+   "chars": 136,
+   "takes": [
+    {
+     "take": 1,
+     "text": "First, real commands: build, validate and evaluate a small dataset. Then the live Console on the frozen results. Then the honest limits.",
+     "session_id": "AO8uKGb2IsPZ23V5DGn4",
+     "generation_id": "w1Y5ZC7Ip9v6bVfZ2gbV",
+     "credits": 136,
+     "file": "elevenlabs_raw/cue_04.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 5,
+   "file": "elevenlabs_raw/cue_05.mp3",
+   "text": "Real command output, captured 6 December 2026; idle time trimmed. Run from a scratch folder with a minimal environment: no API keys, no model calls.",
+   "session_id": "eH2R9EPMj5CLo1GXximf",
+   "generation_id": "ZCOPF3RX5k51fMByiSdR",
+   "credits": 148,
+   "chars": 148,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Real command output, captured 6 December 2026; idle time trimmed. Run from a scratch folder with a minimal environment: no API keys, no model calls.",
+     "session_id": "eH2R9EPMj5CLo1GXximf",
+     "generation_id": "ZCOPF3RX5k51fMByiSdR",
+     "credits": 148,
+     "file": "elevenlabs_raw/cue_05.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 6,
+   "file": "elevenlabs_raw/cue_06.mp3",
+   "text": "One command ran the whole pipeline: 51 task drafts, 34 images, 51 accepted, 0 rejected, in 2.3 seconds.",
+   "session_id": "hwJCkj0Y8RUx3TuLOV1z",
+   "generation_id": "tPfoebzuKkMTFyOpaWss",
+   "credits": 103,
+   "chars": 103,
+   "takes": [
+    {
+     "take": 1,
+     "text": "One command ran scenario, fault injection, task building, rendering and validation: 51 task drafts, 34 images, 51 accepted, 0 rejected, in 2.2 seconds.",
+     "session_id": "3uCTybQzX5X2xryrR9FQ",
+     "generation_id": "YENXkE7jSt1iUrSLiOtj",
+     "credits": 151,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_06_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "One command ran the whole pipeline: 51 task drafts, 34 images, 51 accepted, 0 rejected, in 2.2 seconds.",
+     "session_id": "pLxhQMRsospMEGmbULyk",
+     "generation_id": "b1PPgOro4zr6yMNULivQ",
+     "credits": 103,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_06_v2.mp3",
+     "superseded": true
+    },
+    {
+     "take": 3,
+     "text": "One command ran the whole pipeline: 51 task drafts, 34 images, 51 accepted, 0 rejected, in 2.3 seconds.",
+     "session_id": "hwJCkj0Y8RUx3TuLOV1z",
+     "generation_id": "tPfoebzuKkMTFyOpaWss",
+     "credits": 103,
+     "file": "elevenlabs_raw/cue_06.mp3",
+     "active": true,
+     "note": "regenerated because the fresh recording of the demo measured different run times than the earlier recording the previous takes quoted: build 2.3 s (was 2.2 s), silent mutation step 35 s (was 38 s)"
+    }
+   ]
+  },
+  {
+   "cue": 7,
+   "file": "elevenlabs_raw/cue_07.mp3",
+   "text": "The dataset folder holds the images, clean specs, render records, validation reports, the task file and the blind pack.",
+   "session_id": "6bj7i75qGEjUiZ8XSWNG",
+   "generation_id": "KIIW2ts6bbrYLpibb2ld",
+   "credits": 119,
+   "chars": 119,
+   "takes": [
+    {
+     "take": 1,
+     "text": "The dataset folder holds the images, clean specs, render records, validation reports, the task file and the blind pack.",
+     "session_id": "6bj7i75qGEjUiZ8XSWNG",
+     "generation_id": "KIIW2ts6bbrYLpibb2ld",
+     "credits": 119,
+     "file": "elevenlabs_raw/cue_07.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 8,
+   "file": "elevenlabs_raw/cue_08.mp3",
+   "text": "Mutation test: corrupt tasks on purpose (wrong answers, swapped images, edited fault records) and check that the validator rejects every one.",
+   "session_id": "yTPSFOOITzeFHjiYeZVI",
+   "generation_id": "UJBNIOvTwTPQWtGTB0n2",
+   "credits": 141,
+   "chars": 141,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Mutation test: corrupt tasks on purpose (wrong answers, swapped images, edited fault records) and check that the validator rejects every one.",
+     "session_id": "yTPSFOOITzeFHjiYeZVI",
+     "generation_id": "UJBNIOvTwTPQWtGTB0n2",
+     "credits": 141,
+     "file": "elevenlabs_raw/cue_08.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 9,
+   "file": "elevenlabs_raw/cue_09.mp3",
+   "text": "On this small smoke set, 537 of 537 corrupted tasks were rejected. The 35 silent seconds were trimmed; frozen-set results come later.",
+   "session_id": "KaMXE06w91P6JTHhx91z",
+   "generation_id": "Dg4r7eF5RuLGFsxzn6he",
+   "credits": 133,
+   "chars": 133,
+   "takes": [
+    {
+     "take": 1,
+     "text": "On this small smoke set, 537 of 537 corrupted tasks were rejected. The 38 seconds of silent computing was trimmed; the frozen set's result comes later.",
+     "session_id": "vNYbJmgekmIKAlDqE7py",
+     "generation_id": "IW9hkVnOYhv0zK1p0YY3",
+     "credits": 151,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_09_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "On this small smoke set, 537 of 537 corrupted tasks were rejected. The 38 silent seconds were trimmed; frozen-set results come later.",
+     "session_id": "hKpGCXDRPcFypMqy0muG",
+     "generation_id": "8F2VSaXMimhDgbLklVv3",
+     "credits": 133,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_09_v2.mp3",
+     "superseded": true
+    },
+    {
+     "take": 3,
+     "text": "On this small smoke set, 537 of 537 corrupted tasks were rejected. The 35 silent seconds were trimmed; frozen-set results come later.",
+     "session_id": "KaMXE06w91P6JTHhx91z",
+     "generation_id": "Dg4r7eF5RuLGFsxzn6he",
+     "credits": 133,
+     "file": "elevenlabs_raw/cue_09.mp3",
+     "active": true,
+     "note": "regenerated because the fresh recording of the demo measured different run times than the earlier recording the previous takes quoted: build 2.3 s (was 2.2 s), silent mutation step 35 s (was 38 s)"
+    }
+   ]
+  },
+  {
+   "cue": 10,
+   "file": "elevenlabs_raw/cue_10.mp3",
+   "text": "Evaluation runs over the blind pack. This is the mock provider: a plumbing check, given the hidden truth by design, and never reported as a result.",
+   "session_id": "mClINOCjR7NZLoamXhd7",
+   "generation_id": "DtpJWLRcJYwLOOl0sB68",
+   "credits": 147,
+   "chars": 147,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Evaluation runs over the blind pack. This is the mock provider: a plumbing check, given the hidden truth by design, and never reported as a result.",
+     "session_id": "mClINOCjR7NZLoamXhd7",
+     "generation_id": "DtpJWLRcJYwLOOl0sB68",
+     "credits": 147,
+     "file": "elevenlabs_raw/cue_10.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 11,
+   "file": "elevenlabs_raw/cue_11.mp3",
+   "text": "What an evaluated model receives from the blind pack: opaque ids, an image path and the question text. Nothing else.",
+   "session_id": "KgcW5aMY2s4zcve4jerK",
+   "generation_id": "mVz7eamgR0a4SRiHTewW",
+   "credits": 116,
+   "chars": 116,
+   "takes": [
+    {
+     "take": 1,
+     "text": "What an evaluated model receives from the blind pack: opaque ids, an image path and the question text. Nothing else.",
+     "session_id": "KgcW5aMY2s4zcve4jerK",
+     "generation_id": "mVz7eamgR0a4SRiHTewW",
+     "credits": 116,
+     "file": "elevenlabs_raw/cue_11.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 12,
+   "file": "elevenlabs_raw/cue_12.mp3",
+   "text": "Only five fields per task, with no spec, no fault record and no answer.",
+   "session_id": "gpJfTIETVuqKDXlcHNHB",
+   "generation_id": "9d6hfxWVd8gV7TRQ067V",
+   "credits": 71,
+   "chars": 71,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Five fields per task: id, image, question, answer kind, options. No spec, no fault record, no answer.",
+     "session_id": "Ya0ghj6wcgOfXWscm6cp",
+     "generation_id": "E4mpuAteX1u1Ddywn6we",
+     "credits": 101,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_12_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "Only five fields per task, with no spec, no fault record and no answer.",
+     "session_id": "gpJfTIETVuqKDXlcHNHB",
+     "generation_id": "9d6hfxWVd8gV7TRQ067V",
+     "credits": 71,
+     "file": "elevenlabs_raw/cue_12.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 13,
+   "file": "elevenlabs_raw/cue_13.mp3",
+   "text": "Each audit question lists the same five defect types as a menu, whether or not a fault exists. It never says which one, if any, is present.",
+   "session_id": "PwYIsMJBJLMUVQSRvlwl",
+   "generation_id": "hN5v4Y4uCAYgzkzSWzvA",
+   "credits": 139,
+   "chars": 139,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Each audit question lists the same five defect types as a menu, whether or not a fault exists. It never says which one, if any, is present.",
+     "session_id": "PwYIsMJBJLMUVQSRvlwl",
+     "generation_id": "hN5v4Y4uCAYgzkzSWzvA",
+     "credits": 139,
+     "file": "elevenlabs_raw/cue_13.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 14,
+   "file": "elevenlabs_raw/cue_14.mp3",
+   "text": "Next, the DashGuard Console, live, on the frozen standard dataset. It is local and read-only, and it makes no network calls.",
+   "session_id": "ZmnxBY4oUvhAlAv7i5iG",
+   "generation_id": "a778EMai9ODJBm8IqB5E",
+   "credits": 124,
+   "chars": 124,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Next, the DashGuard Console, live, on the frozen standard dataset. It is local and read-only, and it makes no network calls.",
+     "session_id": "ZmnxBY4oUvhAlAv7i5iG",
+     "generation_id": "a778EMai9ODJBm8IqB5E",
+     "credits": 124,
+     "file": "elevenlabs_raw/cue_14.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 15,
+   "file": "elevenlabs_raw/cue_15.mp3",
+   "text": "The ledger links every check to its proof: 296 tasks, 193 images.",
+   "session_id": "Qqwn3cQlSA9C78bPrnIP",
+   "generation_id": "vDvjautMBSyVwAYaiVKo",
+   "credits": 65,
+   "chars": 65,
+   "takes": [
+    {
+     "take": 1,
+     "text": "The evidence ledger links every check to its proof: 296 tasks on 193 images from 72 scenarios.",
+     "session_id": "TkCo1JzBpqHLXKR4rqwW",
+     "generation_id": "bwvUUPvSkF4Zn5aTRP2o",
+     "credits": 94,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_15_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "The ledger links every check to its proof: 296 tasks, 193 images.",
+     "session_id": "Qqwn3cQlSA9C78bPrnIP",
+     "generation_id": "vDvjautMBSyVwAYaiVKo",
+     "credits": 65,
+     "file": "elevenlabs_raw/cue_15.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 16,
+   "file": "elevenlabs_raw/cue_16.mp3",
+   "text": "Specimens: each dashboard is one image plus the question a model receives. The answer key stays hidden until you reveal it.",
+   "session_id": "tKCj69ADf03mzPc5wUxQ",
+   "generation_id": "IJpXBBKLY8hV87XVOUF2",
+   "credits": 123,
+   "chars": 123,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Specimens: each dashboard is one image plus the question a model receives. The answer key stays hidden until you reveal it.",
+     "session_id": "tKCj69ADf03mzPc5wUxQ",
+     "generation_id": "IJpXBBKLY8hV87XVOUF2",
+     "credits": 123,
+     "file": "elevenlabs_raw/cue_16.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 17,
+   "file": "elevenlabs_raw/cue_17.mp3",
+   "text": "Specimen one. Each dashboard has exactly one planted fault, or none. Look for it before the reveal.",
+   "session_id": "lvehmJyAbEHizywHzPn1",
+   "generation_id": "ElrmFro30fm3Bmdm6Rkr",
+   "credits": 99,
+   "chars": 99,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Specimen one. Each dashboard has exactly one planted fault, or none. Look for it before the reveal.",
+     "session_id": "lvehmJyAbEHizywHzPn1",
+     "generation_id": "ElrmFro30fm3Bmdm6Rkr",
+     "credits": 99,
+     "file": "elevenlabs_raw/cue_17.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 18,
+   "file": "elevenlabs_raw/cue_18.mp3",
+   "text": "Pressing R reveals the answer. No fault was planted: this is a clean control, and clean controls measure false alarms.",
+   "session_id": "wZHbBceGsvjq0DC8ew2v",
+   "generation_id": "99abbVSa5PgR7gKM0pWH",
+   "credits": 118,
+   "chars": 118,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Pressing R reveals the answer. No fault was planted: this is a clean control, and clean controls measure false alarms.",
+     "session_id": "wZHbBceGsvjq0DC8ew2v",
+     "generation_id": "99abbVSa5PgR7gKM0pWH",
+     "credits": 118,
+     "file": "elevenlabs_raw/cue_18.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 19,
+   "file": "elevenlabs_raw/cue_19.mp3",
+   "text": "Specimen two. Can you see the fault?",
+   "session_id": "107hcAfplctBiaN0vAjv",
+   "generation_id": "cV3nPujjFK0yICXgkZWE",
+   "credits": 36,
+   "chars": 36,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Specimen two. Can you see the fault?",
+     "session_id": "107hcAfplctBiaN0vAjv",
+     "generation_id": "cV3nPujjFK0yICXgkZWE",
+     "credits": 36,
+     "file": "elevenlabs_raw/cue_19.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 20,
+   "file": "elevenlabs_raw/cue_20.mp3",
+   "text": "Revealed: the bar for Brackets prints 21,920 but is drawn at about 31,300. The orange box marks the panel.",
+   "session_id": "iO19G2MM3Sknjq4IP8Vs",
+   "generation_id": "aRcoZtJukDTcSe9CylrQ",
+   "credits": 106,
+   "chars": 106,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Revealed: the bar for Brackets prints 21,920 but is drawn at about 31,300. The orange box marks the panel and the key states the evidence.",
+     "session_id": "zzlW0pmyZSRBNM1Tla0m",
+     "generation_id": "RDqLf6jOXnLhw1iQ1WWz",
+     "credits": 138,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_20_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "Revealed: the bar for Brackets prints 21,920 but is drawn at about 31,300. The orange box marks the panel.",
+     "session_id": "iO19G2MM3Sknjq4IP8Vs",
+     "generation_id": "aRcoZtJukDTcSe9CylrQ",
+     "credits": 106,
+     "file": "elevenlabs_raw/cue_20.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 21,
+   "file": "elevenlabs_raw/cue_21.mp3",
+   "text": "The pixel check re-measured this bar from the PNG: printed 21,920, drawn 31,289.",
+   "session_id": "396Uzj9V1lLVtlHgIw7u",
+   "generation_id": "hQfQauRMAIT4u4AXJYZi",
+   "credits": 80,
+   "chars": 80,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Each task carries its validation checks. The pixel check re-measured this bar from the PNG: printed 21,920, drawn height reads 31,289.",
+     "session_id": "GjOiB7cGNI20dvHbxSSM",
+     "generation_id": "tHn7LlH24CQtUEaQBfwl",
+     "credits": 134,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_21_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "The pixel check re-measured this bar from the PNG: printed 21,920, drawn 31,289.",
+     "session_id": "396Uzj9V1lLVtlHgIw7u",
+     "generation_id": "hQfQauRMAIT4u4AXJYZi",
+     "credits": 80,
+     "file": "elevenlabs_raw/cue_21.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 22,
+   "file": "elevenlabs_raw/cue_22.mp3",
+   "text": "Printed text is compared with the renderer's own record. That is not OCR, and we say so.",
+   "session_id": "1fQ6kJ6TFIOLsZfsJfII",
+   "generation_id": "rp5rUmwGn6qRLyGMSdg7",
+   "credits": 88,
+   "chars": 88,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Printed text is compared with the renderer's own record. That is not OCR, and we say so.",
+     "session_id": "1fQ6kJ6TFIOLsZfsJfII",
+     "generation_id": "rp5rUmwGn6qRLyGMSdg7",
+     "credits": 88,
+     "file": "elevenlabs_raw/cue_22.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 23,
+   "file": "elevenlabs_raw/cue_23.mp3",
+   "text": "Proof page: 296 of 296 tasks pass all error-level checks.",
+   "session_id": "d6WmfuCNvWe6ksHsu5nB",
+   "generation_id": "oOUaDJRN0HpsbXBWEkaq",
+   "credits": 57,
+   "chars": 57,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Proof page: 296 of 296 tasks pass every error-level check, and 0 were rejected.",
+     "session_id": "9I8vwYsx2KZa53ObYwDM",
+     "generation_id": "dGXXIe9GGXISwv80MRzN",
+     "credits": 79,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_23_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "Proof page: 296 of 296 tasks pass all error-level checks.",
+     "session_id": "d6WmfuCNvWe6ksHsu5nB",
+     "generation_id": "oOUaDJRN0HpsbXBWEkaq",
+     "credits": 57,
+     "file": "elevenlabs_raw/cue_23.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 24,
+   "file": "elevenlabs_raw/cue_24.mp3",
+   "text": "Read the first row precisely: geometry and colour are re-measured from the PNG; printed text is checked against the renderer's record, not by OCR.",
+   "session_id": "qnJ7CvuTclNFwH71zHbN",
+   "generation_id": "kqWj25GkPTzRBM3Gcpjx",
+   "credits": 146,
+   "chars": 146,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Read the first row precisely: geometry and colour are re-measured from the PNG; printed text is checked against the renderer's record, not by OCR.",
+     "session_id": "qnJ7CvuTclNFwH71zHbN",
+     "generation_id": "kqWj25GkPTzRBM3Gcpjx",
+     "credits": 146,
+     "file": "elevenlabs_raw/cue_24.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 25,
+   "file": "elevenlabs_raw/cue_25.mp3",
+   "text": "Mutation testing: all 779 corrupted tasks rejected, across 32 kinds, 0 survivors.",
+   "session_id": "hktjhu1L2wQMN2TCXUxR",
+   "generation_id": "nrcQhKNfCd5QAnEEW3Vc",
+   "credits": 81,
+   "chars": 81,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Mutation testing: 779 of 779 corrupted tasks rejected, across 32 kinds, with 0 survivors.",
+     "session_id": "leBsDIUsNpfZzbL89zXU",
+     "generation_id": "xioEqnlFGQdqjnUxRIQe",
+     "credits": 89,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_25_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "Mutation testing: all 779 corrupted tasks rejected, across 32 kinds, 0 survivors.",
+     "session_id": "hktjhu1L2wQMN2TCXUxR",
+     "generation_id": "nrcQhKNfCd5QAnEEW3Vc",
+     "credits": 81,
+     "file": "elevenlabs_raw/cue_25.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 26,
+   "file": "elevenlabs_raw/cue_26.mp3",
+   "text": "Rebuilding from the same seed matched all 193 image hashes on this pinned setup only. Human review: 0 of 60 verdicts so far.",
+   "session_id": "38cBuuTKoZd7cYPhsh0q",
+   "generation_id": "wGbsJgX3ChUNeyzhuyhg",
+   "credits": 124,
+   "chars": 124,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Rebuilding from the same seed matched all 193 image hashes on this pinned setup only. Human review: 0 of 60 verdicts so far.",
+     "session_id": "38cBuuTKoZd7cYPhsh0q",
+     "generation_id": "wGbsJgX3ChUNeyzhuyhg",
+     "credits": 124,
+     "file": "elevenlabs_raw/cue_26.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 27,
+   "file": "elevenlabs_raw/cue_27.mp3",
+   "text": "With the image, one attempt each: Opus 100 percent, Sonnet 100, Haiku 98.3 percent.",
+   "session_id": "ZtMXZPwO7yHQY4pothr0",
+   "generation_id": "iROK4pzHlEbZF6EMccFt",
+   "credits": 83,
+   "chars": 83,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Frozen results, one attempt each. With the image: Opus 100 percent, Sonnet 100 percent, Haiku 98.3 percent.",
+     "session_id": "pwCiL7zQva1LM2iMs1WC",
+     "generation_id": "Pb9kbFJkElir9Y9A2GPM",
+     "credits": 107,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_27_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "With the image, one attempt each: Opus 100 percent, Sonnet 100, Haiku 98.3 percent.",
+     "session_id": "ZtMXZPwO7yHQY4pothr0",
+     "generation_id": "iROK4pzHlEbZF6EMccFt",
+     "credits": 83,
+     "file": "elevenlabs_raw/cue_27.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 28,
+   "file": "elevenlabs_raw/cue_28.mp3",
+   "text": "Ceiling effect: the standard tier cannot separate Sonnet from Opus, so differences between them are unresolved.",
+   "session_id": "Jv6AShtjRI6baKDtVrRs",
+   "generation_id": "TXxFhHcoEISrs4ZUbnHl",
+   "credits": 111,
+   "chars": 111,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Ceiling effect: the standard tier cannot separate Sonnet from Opus, so differences between them are unresolved.",
+     "session_id": "Jv6AShtjRI6baKDtVrRs",
+     "generation_id": "TXxFhHcoEISrs4ZUbnHl",
+     "credits": 111,
+     "file": "elevenlabs_raw/cue_28.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 29,
+   "file": "elevenlabs_raw/cue_29.mp3",
+   "text": "Gemini Flash 61.5 percent, Flash-Lite 60.1, Llama Scout 43.2 percent.",
+   "session_id": "h2OoGMdSXted8RjuiyJi",
+   "generation_id": "6aF1z6dAB2PYsMSIfRjh",
+   "credits": 69,
+   "chars": 69,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Gemini 2.5 Flash 61.5 percent, Gemini 3.1 Flash-Lite 60.1, Llama 4 Scout 43.2. Always-consistent baseline 29.1, random 20.3.",
+     "session_id": "TShsw28ih5o9I1b4vxHz",
+     "generation_id": "mDQBNLXuyO8H1LkLeM58",
+     "credits": 124,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_29_v1.mp3",
+     "superseded": true
+    },
+    {
+     "text": "Gemini Flash 61.5 percent, Flash-Lite 60.1, Llama Scout 43.2. Baselines: 29.1 and 20.3.",
+     "session_id": "WjgH278Gk4q3ZZQiKbhJ",
+     "generation_id": "ge0GBH1FINTiUgw8pioG",
+     "credits": 87,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_29_v2.mp3",
+     "take": 2,
+     "superseded": true
+    },
+    {
+     "take": 3,
+     "text": "Gemini Flash 61.5 percent, Flash-Lite 60.1, Llama Scout 43.2 percent.",
+     "session_id": "h2OoGMdSXted8RjuiyJi",
+     "generation_id": "6aF1z6dAB2PYsMSIfRjh",
+     "credits": 69,
+     "file": "elevenlabs_raw/cue_29.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 30,
+   "file": "elevenlabs_raw/cue_30.mp3",
+   "text": "They read dashboards but raise false alarms on clean ones: Gemini 2.5 Flash flagged 65 of 72. Not a ranking of model families: routes and settings differ.",
+   "session_id": "V8NJ24Ya4lUGXyKbxVYR",
+   "generation_id": "aXWUFVETA8xywlvVpyPG",
+   "credits": 154,
+   "chars": 154,
+   "takes": [
+    {
+     "take": 1,
+     "text": "They read dashboards but raise false alarms on clean ones: Gemini 2.5 Flash flagged 65 of 72. Not a ranking of model families: routes and settings differ.",
+     "session_id": "V8NJ24Ya4lUGXyKbxVYR",
+     "generation_id": "aXWUFVETA8xywlvVpyPG",
+     "credits": 154,
+     "file": "elevenlabs_raw/cue_30.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 31,
+   "file": "elevenlabs_raw/cue_31.mp3",
+   "text": "Printed text only: Haiku 65.2 percent, Sonnet 62.2. Question alone: 19.3 and 21.3.",
+   "session_id": "NRrZmRK1PaCpwPEoDhjf",
+   "generation_id": "c2b0ogicLcdunBqiqceV",
+   "credits": 82,
+   "chars": 82,
+   "takes": [
+    {
+     "take": 1,
+     "text": "With only the printed text and no image: Haiku 65.2 percent, Sonnet 62.2. With the question alone: 19.3 and 21.3.",
+     "session_id": "N1V7Th8g40n74qDT9yQ8",
+     "generation_id": "6UCBdYi13XCjlZzWXbHV",
+     "credits": 113,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_31_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "Printed text only: Haiku 65.2 percent, Sonnet 62.2. Question alone: 19.3 and 21.3.",
+     "session_id": "NRrZmRK1PaCpwPEoDhjf",
+     "generation_id": "c2b0ogicLcdunBqiqceV",
+     "credits": 82,
+     "file": "elevenlabs_raw/cue_31.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 32,
+   "file": "elevenlabs_raw/cue_32.mp3",
+   "text": "Bar-versus-label and legend-swap faults need the pixels: 0 of 32 without the image for both; with it, Haiku 31 and Sonnet 32.",
+   "session_id": "AJgsxrLwfs2RAPAJ4Rzy",
+   "generation_id": "ePZbrngEafnW8tSrUKn1",
+   "credits": 125,
+   "chars": 125,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Bar-versus-label and legend-swap faults need the pixels: 0 of 32 without the image for both; with it, Haiku 31 and Sonnet 32.",
+     "session_id": "AJgsxrLwfs2RAPAJ4Rzy",
+     "generation_id": "ePZbrngEafnW8tSrUKn1",
+     "credits": 125,
+     "file": "elevenlabs_raw/cue_32.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 33,
+   "file": "elevenlabs_raw/cue_33.mp3",
+   "text": "But printed text alone still solves about 62 to 65 percent, so some tasks are text-solvable by design, labelled as reading controls.",
+   "session_id": "eVhmLcFRxRNn8Gm9Ry9a",
+   "generation_id": "4YSFvf1cKcA1t6pJJsPZ",
+   "credits": 132,
+   "chars": 132,
+   "takes": [
+    {
+     "take": 1,
+     "text": "But printed text alone still solves about 62 to 65 percent, so some tasks are text-solvable by design, labelled as reading controls.",
+     "session_id": "eVhmLcFRxRNn8Gm9Ry9a",
+     "generation_id": "4YSFvf1cKcA1t6pJJsPZ",
+     "credits": 132,
+     "file": "elevenlabs_raw/cue_33.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 34,
+   "file": "elevenlabs_raw/cue_34.mp3",
+   "text": "Honest limits. The images are static and synthetic. We make no claim that the results transfer to real dashboard screenshots.",
+   "session_id": "PpBSCt1baMhGe3EeqiM0",
+   "generation_id": "vvsyUyzyoWJ3ouZkzCOb",
+   "credits": 125,
+   "chars": 125,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Honest limits. The images are static and synthetic. We make no claim that the results transfer to real dashboard screenshots.",
+     "session_id": "PpBSCt1baMhGe3EeqiM0",
+     "generation_id": "vvsyUyzyoWJ3ouZkzCOb",
+     "credits": 125,
+     "file": "elevenlabs_raw/cue_34.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 35,
+   "file": "elevenlabs_raw/cue_35.mp3",
+   "text": "The standard tier is near ceiling: over both tiers, Sonnet and Opus each score 447 of 447. It cannot rank them.",
+   "session_id": "3GQbRxMgQpZ7NSKVUuel",
+   "generation_id": "aQywEWfy3nRQErYsLec9",
+   "credits": 111,
+   "chars": 111,
+   "takes": [
+    {
+     "take": 1,
+     "text": "The standard tier is near ceiling: over both tiers, Sonnet and Opus each score 447 of 447. It cannot rank them.",
+     "session_id": "3GQbRxMgQpZ7NSKVUuel",
+     "generation_id": "aQywEWfy3nRQErYsLec9",
+     "credits": 111,
+     "file": "elevenlabs_raw/cue_35.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 36,
+   "file": "elevenlabs_raw/cue_36.mp3",
+   "text": "The text record is not OCR. Review sheets for 100 tasks exist, but no verdicts yet: 0 of 100.",
+   "session_id": "zQ9WhkHOvpXAzS3X3iCi",
+   "generation_id": "dKhx8Jc3NJ3AIpY0iGfr",
+   "credits": 93,
+   "chars": 93,
+   "takes": [
+    {
+     "take": 1,
+     "text": "The text record is not OCR. Human review sheets for 100 tasks are prepared, but no verdicts are recorded: 0 of 100.",
+     "session_id": "sJhertJkIoM2X8RKMaBf",
+     "generation_id": "dSByiMKrAaVhr072XHY2",
+     "credits": 115,
+     "file": "elevenlabs_raw/superseded_first_pass/cue_36_v1.mp3",
+     "superseded": true
+    },
+    {
+     "take": 2,
+     "text": "The text record is not OCR. Review sheets for 100 tasks exist, but no verdicts yet: 0 of 100.",
+     "session_id": "zQ9WhkHOvpXAzS3X3iCi",
+     "generation_id": "dKhx8Jc3NJ3AIpY0iGfr",
+     "credits": 93,
+     "file": "elevenlabs_raw/cue_36.mp3",
+     "active": true
+    }
+   ]
+  },
+  {
+   "cue": 37,
+   "file": "elevenlabs_raw/cue_37.mp3",
+   "text": "Every tool and model is declared in the declarations document in the docs folder. The evidence is in the readme, the technical explanation and the audit folder.",
+   "session_id": "WUeTGHCjsGFuDKvcP4rn",
+   "generation_id": "5adJwaZOfepUIUORHZfS",
+   "credits": 160,
+   "chars": 160,
+   "takes": [
+    {
+     "take": 1,
+     "text": "Every tool and model is declared in the declarations document in the docs folder. The evidence is in the readme, the technical explanation and the audit folder.",
+     "session_id": "WUeTGHCjsGFuDKvcP4rn",
+     "generation_id": "5adJwaZOfepUIUORHZfS",
+     "credits": 160,
+     "file": "elevenlabs_raw/cue_37.mp3",
+     "active": true
+    }
+   ]
+  }
+ ],
+ "total_credits_charged_all_takes": 5998,
+ "total_credits_active_clips": 4152,
+ "total_chars_active_clips": 4152,
+ "takes_note": "37 cues for the original captions plus 2 bookend clips = 54 generations. Every cue was generated once; 12 cues were then generated again with tighter wording because the first take ran longer than its caption slot (cue 29 twice), and cues 6 and 9 a third time because the numbers in the narration (2.2 s, 38 s) no longer matched the fresh screen recording (2.3 s, 35 s). 15 superseded takes are kept under elevenlabs_raw/superseded_first_pass/ and are not used in the video. Cue 1 (the original title card) was cut from the final video on 6 Dec 2026 (demo/trim_intro.py) and its clip is unused; the video uses bookend_intro, cue_02 to cue_37 and bookend_outro, in that order (clipmap.json). total_credits_active_clips counts only the clips used in the video.",
+ "bookends": [
+  {
+   "role": "opening card, first caption of the video",
+   "file": "elevenlabs_raw/bookend_intro.mp3",
+   "text": "We are team Looper, and this is DashGuard Bench, the project we worked on. Let's start.",
+   "session_id": "3HB3HokZTZneD4kdBTor",
+   "generation_id": "VNZHb4ybUXb4emn4sSS5",
+   "credits": 87,
+   "chars": 87,
+   "service_duration_secs": 5.68
+  },
+  {
+   "role": "closing card, last caption of the video",
+   "file": "elevenlabs_raw/bookend_outro.mp3",
+   "text": "Thank you.",
+   "session_id": "h0Ytmfu1n0pLFRNMeJSo",
+   "generation_id": "bSU3vTluGtzegf08UB2m",
+   "credits": 10,
+   "chars": 10,
+   "service_duration_secs": 0.72
+  }
+ ],
+ "clipmap": "clipmap.json lists the 38 clips of the finished video in caption order: bookend_intro, cue_02 ... cue_37, bookend_outro."
+}

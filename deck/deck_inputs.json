@@ -1,0 +1,8 @@
+{
+  "_help": "Edit these three values, then run: python3 deck/build_final_deck.py && python3 deck/render_pdf.py deck/DashGuard_Bench_Innodata_Final.pptx deck/DashGuard_Bench_Innodata_Final.pdf . The human-review count is NOT set here: it is counted from the verdict columns of runs/full/human_review/review.csv and runs/hard/human_review/review.csv (a task counts when all three y/n columns are filled).",
+  "team_name": "DashGuard Bench",
+  "team_name_confirmed": true,
+  "video_link": "",
+  "video_file": "demo/dashguard_walkthrough_voiced.mp4",
+  "_team_source": "Team name, leader and members are identical in deck/superseded/*.pptx and the current cover; confirmed from them on the user's instruction (6 Dec). Change team_name if the portal registration differs."
+}

@@ -1,0 +1,152 @@
+1
+00:00:00,000 --> 00:00:06,800
+We are team Looper, and this is DashGuard Bench, the project we worked on. Let's start.
+
+2
+00:00:06,800 --> 00:00:16,960
+A dashboard can load fine and still show wrong content. One AWS team logged 802 dashboard content failures in 30 days, fewer than 1% reported by users.
+
+3
+00:00:16,960 --> 00:00:27,200
+Their failures were permission, filter and rendering errors. Ours are synthetic stand-ins. Can frontier models find such faults, and where do they fail?
+
+4
+00:00:27,200 --> 00:00:37,240
+First, real commands: build, validate and evaluate a small dataset. Then the live Console on the frozen results. Then the honest limits.
+
+5
+00:00:37,240 --> 00:00:46,920
+Real command output, captured 2026-12-06; idle time trimmed. Run from a scratch folder with a minimal environment: no API keys, no model calls.
+
+6
+00:00:46,920 --> 00:00:56,720
+One command ran scenario, fault injection, task building, rendering and validation: 51 task drafts, 34 images, 51 accepted, 0 rejected, in 2.3 s.
+
+7
+00:00:56,720 --> 00:01:04,920
+The dataset folder holds the images, clean specs, render records, validation reports, the task file and the blind pack.
+
+8
+00:01:04,920 --> 00:01:14,480
+Mutation test: corrupt tasks on purpose (wrong answers, swapped images, edited fault records) and check that the validator rejects every one.
+
+9
+00:01:14,480 --> 00:01:24,280
+On this small smoke set, 537 of 537 corrupted tasks were rejected. The 35 s of silent computing was trimmed; the frozen set's result comes later.
+
+10
+00:01:24,280 --> 00:01:34,160
+Evaluation runs over the blind pack. This is the mock provider: a plumbing check, given the hidden truth by design, and never reported as a result.
+
+11
+00:01:34,160 --> 00:01:42,240
+What an evaluated model receives from the blind pack: opaque ids, an image path and the question text. Nothing else.
+
+12
+00:01:42,240 --> 00:01:49,320
+Five fields per task: id, image, question, answer kind, options. No spec, no fault record, no answer.
+
+13
+00:01:49,320 --> 00:01:58,960
+Each audit question lists the same five defect types as a menu, whether or not a fault exists. It never says which one, if any, is present.
+
+14
+00:01:58,960 --> 00:02:07,440
+Next, the DashGuard Console, live, on the frozen standard dataset. It is local and read-only, and it makes no network calls.
+
+15
+00:02:07,440 --> 00:02:14,120
+The evidence ledger links every check to its proof: 296 tasks on 193 images from 72 scenarios.
+
+16
+00:02:14,120 --> 00:02:22,640
+Specimens: each dashboard is one image plus the question a model receives. The answer key stays hidden until you reveal it.
+
+17
+00:02:22,640 --> 00:02:29,640
+Specimen one. Each dashboard has exactly one planted fault, or none. Look for it before the reveal.
+
+18
+00:02:29,640 --> 00:02:37,560
+Key R reveals the answer. No fault was planted: this is a clean control, and clean controls measure false alarms.
+
+19
+00:02:37,560 --> 00:02:41,560
+Specimen two. Can you see the fault?
+
+20
+00:02:41,560 --> 00:02:50,920
+Revealed: the bar for Brackets prints 21,920 but is drawn at about 31,300. The orange box marks the panel and the key states the evidence.
+
+21
+00:02:50,920 --> 00:03:00,040
+Each task carries its validation checks. The pixel check re-measured this bar from the PNG: printed 21,920, drawn height reads 31,289.
+
+22
+00:03:00,040 --> 00:03:06,480
+Printed text is compared with the renderer's own record. That is not OCR, and we say so.
+
+23
+00:03:06,480 --> 00:03:12,280
+Proof page: 296 of 296 tasks pass every error-level check, and 0 were rejected.
+
+24
+00:03:12,280 --> 00:03:22,120
+Read the first row precisely: geometry and colour are re-measured from the PNG; printed text is checked against the renderer's record, not by OCR.
+
+25
+00:03:22,120 --> 00:03:29,600
+Mutation testing: 779 of 779 deliberately corrupted tasks were rejected, across 32 kinds, with 0 survivors.
+
+26
+00:03:29,600 --> 00:03:39,800
+A rebuild from the same seed matched all 193 image hashes on this pinned setup, not a claim for every machine. Human review: 0 of 60 verdicts so far.
+
+27
+00:03:39,800 --> 00:03:47,920
+Models page: frozen results, 296 tasks per run, one attempt each. With the image: Opus 100%, Sonnet 100%, Haiku 98.3%.
+
+28
+00:03:47,920 --> 00:03:55,680
+Ceiling effect: the standard tier cannot separate Sonnet from Opus, so differences between them are unresolved.
+
+29
+00:03:55,680 --> 00:04:04,120
+Gemini 2.5 Flash 61.5%, Gemini 3.1 Flash-Lite 60.1%, Llama 4 Scout 43.2%. Baselines: always-consistent 29.1%, random 20.3%.
+
+30
+00:04:04,120 --> 00:04:14,480
+They read dashboards but raise false alarms on clean ones: Gemini 2.5 Flash flagged 65 of 72. Not a ranking of model families: routes and settings differ.
+
+31
+00:04:14,480 --> 00:04:23,040
+All conditions. With only the printed text and no image: Haiku 65.2%, Sonnet 62.2%. With the question alone: 19.3% and 21.3%.
+
+32
+00:04:23,040 --> 00:04:32,480
+Bar-versus-label and legend-swap faults need the pixels: 0 of 32 for both Claude models without the image; with it, Haiku 31 and Sonnet 32.
+
+33
+00:04:32,480 --> 00:04:42,280
+But the printed text alone still solves about 62 to 65% overall, so some tasks are text-solvable by design and are labelled as reading controls.
+
+34
+00:04:42,280 --> 00:04:50,840
+Honest limits. The images are static and synthetic. We make no claim that the results transfer to real dashboard screenshots.
+
+35
+00:04:50,840 --> 00:05:00,200
+The standard tier is near ceiling for the best models: over both tiers, Sonnet scores 447 of 447 and Opus 447 of 447. It cannot rank them.
+
+36
+00:05:00,200 --> 00:05:08,200
+The text record is not OCR. Human review sheets for 100 tasks are prepared, but no verdicts are recorded: 0 of 100.
+
+37
+00:05:08,200 --> 00:05:19,560
+Every tool and model is declared in docs/DECLARATIONS.md. Evidence: README.md, docs/TECHNICAL_EXPLANATION.md and the AUDIT folder.
+
+38
+00:05:19,560 --> 00:05:23,560
+Thank you.
+
