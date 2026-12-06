@@ -1,0 +1,24 @@
+CLAUDE.md: FAILED
+dashguard/eval/scoring.py: FAILED
+dashguard/report/build.py: FAILED
+dashguard/web/api.py: FAILED
+dashguard/web/static/app.js: FAILED
+deck/DashGuard_Bench_Final.pdf: FAILED open or read
+deck/DashGuard_Bench_Final.pptx: FAILED open or read
+deck/DashGuard_Bench_Innodata_Template.pdf: FAILED open or read
+deck/DashGuard_Bench_Innodata_Template.pptx: FAILED open or read
+deck/DashGuard_Bench_Submission.pdf: FAILED open or read
+deck/DashGuard_Bench_Submission.pptx: FAILED open or read
+Dockerfile: FAILED
+docs/ARCHITECTURE.md: FAILED
+docs/DECLARATIONS.md: FAILED
+docs/DEMO_SCRIPT.md: FAILED
+docs/TECHNICAL_EXPLANATION.md: FAILED
+pyproject.toml: FAILED
+README.md: FAILED
+runs/full/report/index.html: FAILED
+runs/full/report/report.md: FAILED
+runs/hard/report/index.html: FAILED
+runs/hard/report/report.md: FAILED
+tests/eval/test_scoring.py: FAILED
+tests/report/test_web_api.py: FAILED

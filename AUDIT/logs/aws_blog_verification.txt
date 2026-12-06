@@ -1,0 +1,9 @@
+Independent verification of the AWS blog claims (lead, 2026-12-06 ~19:45 IST), by fetching the page HTML with curl and extracting text.
+URL: https://aws.amazon.com/blogs/machine-learning/how-an-aws-team-detects-dashboard-content-failures-at-scale-using-amazon-bedrock/
+Byline/date (verbatim): "by Kimiya Yokoo , Bernardo Sajonz , and Tatevik Hovhannisyan on 02 SEP 2026"
+802 (verbatim): "30 days of data quantified the gap. It detected 802 content failure instances (row-level data permission errors, filters skipping records, rendering issues, and so on). Fewer than 1 percent had a corresponding user report."
+Totals (verbatim): "153,000 automated content checks performed. 802 content failures detected (0.52 percent of all checks)"
+Detection time (verbatim): "This reduced mean time to detection from up to 72 hours to less than 1 hour."  -> the deck's "72 h -> < 1 h" drops "up to".
+Same population: yes, the "<1% user report" refers to the 802 detected failures.
+Note: the 802 are permission errors, filter errors and rendering issues, i.e. real-world content failures of the same CLASS ("blank, stale, or incorrect data") but NOT DashGuard's five synthetic fault types.
+Raw HTML kept at scratchpad/awsblog/blog.html (untrusted web content; not part of the submission).

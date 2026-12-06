@@ -1,0 +1,22 @@
+python3 -m dashguard build --out runs/demo --smoke
+built 51 task drafts from 12 groups (0 build errors)
+rendered 34 images (0 failures)
+validated: 51 accepted, 0 rejected
+dataset written to runs/demo/dataset: 51 tasks, 34 unique images
+OK dataset: runs/demo/dataset
+python3 -m dashguard mutation --out runs/demo
+{
+ "n_mutants": 537,
+ "n_caught": 537,
+ "catch_rate": 1.0
+}
+python3 -m dashguard baselines --out runs/demo
+baseline done: always_consistent
+baseline done: always_faulty_majority_class
+baseline done: uniform_random
+python3 -m dashguard eval --out runs/demo --provider mock --model mock-vlm
+mock/mock-vlm/image:   0%|          | 0/51 [00:00<?, ?it/s]mock/mock-vlm/image: 100%|██████████| 51/51 [00:00<00:00, 1684.27it/s]
+results: runs/demo/results/mock__mock-vlm__image
+python3 -m dashguard report --out runs/demo
+report: runs/demo/report/index.html
+Open runs/demo/report/index.html

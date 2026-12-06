@@ -1,0 +1,365 @@
+2026-12-06T20:22:33+05:30
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 907B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 108B done
+#3 DONE 0.0s
+
+#4 [ 1/10] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#4 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 279.95kB 0.0s done
+#5 DONE 0.0s
+
+#6 [ 2/10] RUN apt-get update && apt-get install -y --no-install-recommends make     && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [ 3/10] WORKDIR /app
+#7 CACHED
+
+#8 [ 4/10] COPY pyproject.toml constraints.txt ./
+#8 DONE 0.0s
+
+#9 [ 5/10] COPY dashguard ./dashguard
+#9 DONE 0.1s
+
+#10 [ 6/10] RUN pip install --no-cache-dir -c constraints.txt -e ".[models,demo,web,dev]"
+#10 1.245 Obtaining file:///app
+#10 1.246   Installing build dependencies: started
+#10 6.467   Installing build dependencies: finished with status 'done'
+#10 6.468   Checking if build backend supports build_editable: started
+#10 6.889   Checking if build backend supports build_editable: finished with status 'done'
+#10 6.890   Getting requirements to build editable: started
+#10 7.331   Getting requirements to build editable: finished with status 'done'
+#10 7.333   Preparing editable metadata (pyproject.toml): started
+#10 7.760   Preparing editable metadata (pyproject.toml): finished with status 'done'
+#10 8.949 Collecting pydantic>=2.5 (from dashguard==0.1.0)
+#10 9.285   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#10 9.745      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 449.7 kB/s eta 0:00:00
+#10 10.56 Collecting numpy>=1.26 (from dashguard==0.1.0)
+#10 10.61   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+#10 11.54 Collecting pandas>=2.1 (from dashguard==0.1.0)
+#10 11.73   Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+#10 12.22 Collecting matplotlib>=3.8 (from dashguard==0.1.0)
+#10 12.35   Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (80 kB)
+#10 12.53      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.3/80.3 kB 426.5 kB/s eta 0:00:00
+#10 13.27 Collecting pillow>=10.0 (from dashguard==0.1.0)
+#10 13.44   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#10 13.57 Collecting pyyaml>=6.0 (from dashguard==0.1.0)
+#10 13.67   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#10 13.83 Collecting tenacity>=8.2 (from dashguard==0.1.0)
+#10 13.94   Downloading tenacity-9.1.4-py3-none-any.whl.metadata (1.2 kB)
+#10 14.20 Collecting tqdm>=4.66 (from dashguard==0.1.0)
+#10 14.31   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+#10 14.39      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.4/57.4 kB 946.6 kB/s eta 0:00:00
+#10 14.62 Collecting anthropic>=0.40 (from dashguard==0.1.0)
+#10 14.79   Downloading anthropic-2.17.0-py3-none-any.whl.metadata (3.6 kB)
+#10 15.17 Collecting openai>=1.50 (from dashguard==0.1.0)
+#10 15.39   Downloading openai-3.65.0-py3-none-any.whl.metadata (44 kB)
+#10 15.39      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.1/44.1 kB 83.3 MB/s eta 0:00:00
+#10 15.94 Collecting google-genai>=1.0 (from dashguard==0.1.0)
+#10 16.10   Downloading google_genai-3.7.0-py3-none-any.whl.metadata (70 kB)
+#10 16.32      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.3/70.3 kB 278.1 kB/s eta 0:00:00
+#10 16.73 Collecting streamlit>=1.35 (from dashguard==0.1.0)
+#10 17.15   Downloading streamlit-1.68.0-py3-none-any.whl.metadata (14 kB)
+#10 17.29 Collecting plotly>=5.20 (from dashguard==0.1.0)
+#10 17.37   Downloading plotly-7.2.0-py3-none-any.whl.metadata (9.2 kB)
+#10 17.69 Collecting fastapi>=0.110 (from dashguard==0.1.0)
+#10 17.81   Downloading fastapi-0.165.2-py3-none-any.whl.metadata (27 kB)
+#10 18.34 Collecting uvicorn>=0.29 (from dashguard==0.1.0)
+#10 18.55   Downloading uvicorn-0.55.0-py3-none-any.whl.metadata (6.8 kB)
+#10 18.90 Collecting pytest>=8.0 (from dashguard==0.1.0)
+#10 18.93   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+#10 19.16 Collecting httpx>=0.27 (from dashguard==0.1.0)
+#10 19.19   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#10 19.38 Collecting anyio<5,>=4.1.0 (from anthropic>=0.40->dashguard==0.1.0)
+#10 19.72   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 19.81 Collecting docstring-parser<1,>=0.15 (from anthropic>=0.40->dashguard==0.1.0)
+#10 19.86   Downloading docstring_parser-0.18.0-py3-none-any.whl.metadata (3.5 kB)
+#10 19.94 Collecting httpx2<3,>=2.0.0 (from anthropic>=0.40->dashguard==0.1.0)
+#10 20.03   Downloading httpx2-2.18.0-py3-none-any.whl.metadata (10 kB)
+#10 20.54 Collecting jiter<1,>=0.4.0 (from anthropic>=0.40->dashguard==0.1.0)
+#10 20.68   Downloading jiter-0.19.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#10 20.81 Collecting opentelemetry-api<2,>=1.1.0 (from anthropic>=0.40->dashguard==0.1.0)
+#10 21.04   Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+#10 21.16 Collecting sniffio<2,>=1 (from anthropic>=0.40->dashguard==0.1.0)
+#10 21.19   Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+#10 21.44 Collecting typing-extensions<5,>=4.14 (from anthropic>=0.40->dashguard==0.1.0)
+#10 21.59   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 21.86 Collecting starlette>=1.6.0 (from fastapi>=0.110->dashguard==0.1.0)
+#10 21.94   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#10 22.23 Collecting typing-inspection>=0.4.2 (from fastapi>=0.110->dashguard==0.1.0)
+#10 22.47   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 22.66 Collecting annotated-doc>=0.0.2 (from fastapi>=0.110->dashguard==0.1.0)
+#10 22.69   Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+#10 23.03 Collecting google-auth<3.0.0,>=2.56.0 (from google-auth[requests]<3.0.0,>=2.56.0->google-genai>=1.0->dashguard==0.1.0)
+#10 23.13   Downloading google_auth-2.63.3-py3-none-any.whl.metadata (6.0 kB)
+#10 23.38 Collecting requests<3.0.0,>=2.28.1 (from google-genai>=1.0->dashguard==0.1.0)
+#10 23.54   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#10 24.18 Collecting websockets<18.0,>=13.0.0 (from google-genai>=1.0->dashguard==0.1.0)
+#10 24.22   Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#10 24.30 Collecting distro<2,>=1.7.0 (from google-genai>=1.0->dashguard==0.1.0)
+#10 24.40   Downloading distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+#10 24.67 Collecting certifi (from httpx>=0.27->dashguard==0.1.0)
+#10 24.85   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#10 24.94 Collecting httpcore==1.* (from httpx>=0.27->dashguard==0.1.0)
+#10 25.12   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#10 25.37 Collecting idna (from httpx>=0.27->dashguard==0.1.0)
+#10 25.51   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#10 25.74 Collecting h11>=0.16 (from httpcore==1.*->httpx>=0.27->dashguard==0.1.0)
+#10 25.77   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 26.11 Collecting contourpy>=1.0.1 (from matplotlib>=3.8->dashguard==0.1.0)
+#10 26.19   Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+#10 26.25 Collecting cycler>=0.10 (from matplotlib>=3.8->dashguard==0.1.0)
+#10 26.39   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#10 27.35 Collecting fonttools>=4.28.2 (from matplotlib>=3.8->dashguard==0.1.0)
+#10 27.40   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+#10 27.90      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 147.7/147.7 kB 336.7 kB/s eta 0:00:00
+#10 28.46 Collecting kiwisolver>=1.3.1 (from matplotlib>=3.8->dashguard==0.1.0)
+#10 28.59   Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#10 28.61 Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.11/site-packages (from matplotlib>=3.8->dashguard==0.1.0) (26.4)
+#10 28.82 Collecting pyparsing>=3 (from matplotlib>=3.8->dashguard==0.1.0)
+#10 28.89   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+#10 29.05 Collecting python-dateutil>=2.7 (from matplotlib>=3.8->dashguard==0.1.0)
+#10 29.08   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#10 29.83 Collecting narwhals>=1.15.1 (from plotly>=5.20->dashguard==0.1.0)
+#10 29.95   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+#10 30.14 Collecting annotated-types>=0.6.0 (from pydantic>=2.5->dashguard==0.1.0)
+#10 30.19   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 34.28 Collecting pydantic-core==2.50.5 (from pydantic>=2.5->dashguard==0.1.0)
+#10 34.32   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#10 34.44 Collecting iniconfig>=2 (from pytest>=8.0->dashguard==0.1.0)
+#10 34.50   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#10 34.60 Collecting pluggy<2,>=1.6 (from pytest>=8.0->dashguard==0.1.0)
+#10 34.75   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#10 34.85 Collecting pygments>=2.15 (from pytest>=8.0->dashguard==0.1.0)
+#10 35.18   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#10 35.44 Collecting altair!=5.4.0,!=5.4.1,<7,>=5.0.0 (from streamlit>=1.35->dashguard==0.1.0)
+#10 35.62   Downloading altair-6.3.0-py3-none-any.whl.metadata (11 kB)
+#10 35.69 Collecting click<9,>=7.0 (from streamlit>=1.35->dashguard==0.1.0)
+#10 35.75   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 36.10 Collecting pydeck<1,>=0.8.0b4 (from streamlit>=1.35->dashguard==0.1.0)
+#10 36.12   Downloading pydeck-0.9.3-py2.py3-none-any.whl.metadata (4.2 kB)
+#10 37.04 Collecting protobuf<8,>=5.26.1 (from streamlit>=1.35->dashguard==0.1.0)
+#10 37.13   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#10 37.40 Collecting pyarrow!=25.0.0,<27,>=12.0.0 (from streamlit>=1.35->dashguard==0.1.0)
+#10 37.46   Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+#10 37.74 Collecting python-multipart<1,>=0.0.10 (from streamlit>=1.35->dashguard==0.1.0)
+#10 37.92   Downloading python_multipart-0.0.34-py3-none-any.whl.metadata (6.3 kB)
+#10 38.10 Collecting itsdangerous<3,>=2.1.2 (from streamlit>=1.35->dashguard==0.1.0)
+#10 38.14   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#10 38.35 Collecting watchdog<8,>=2.1.5 (from streamlit>=1.35->dashguard==0.1.0)
+#10 38.50   Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl.metadata (69 kB)
+#10 38.59      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.5/69.5 kB 1.9 MB/s eta 0:00:00
+#10 38.77 Collecting jinja2 (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 38.80   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 38.98 Collecting jsonschema>=3.0 (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 39.17   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#10 39.42 Collecting pyasn1-modules>=0.2.1 (from google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai>=1.0->dashguard==0.1.0)
+#10 39.46   Downloading pyasn1_modules-0.4.2-py3-none-any.whl.metadata (3.5 kB)
+#10 40.06 Collecting cryptography>=38.0.3 (from google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai>=1.0->dashguard==0.1.0)
+#10 40.09   Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.5 kB)
+#10 40.31 Collecting httpcore2==2.18.0 (from httpx2<3,>=2.0.0->anthropic>=0.40->dashguard==0.1.0)
+#10 40.48   Downloading httpcore2-2.18.0-py3-none-any.whl.metadata (30 kB)
+#10 40.79 Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->anthropic>=0.40->dashguard==0.1.0)
+#10 40.96   Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+#10 41.49 Collecting tzdata (from python-dateutil>=2.7->matplotlib>=3.8->dashguard==0.1.0)
+#10 41.51   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#10 42.62 Collecting charset_normalizer<4,>=2 (from requests<3.0.0,>=2.28.1->google-genai>=1.0->dashguard==0.1.0)
+#10 42.70   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#10 42.77      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 635.8 kB/s eta 0:00:00
+#10 43.03 Collecting urllib3<3,>=1.26 (from requests<3.0.0,>=2.28.1->google-genai>=1.0->dashguard==0.1.0)
+#10 43.07   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#10 44.21 Collecting cffi>=2.0.0 (from cryptography>=38.0.3->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai>=1.0->dashguard==0.1.0)
+#10 44.26   Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#10 44.59 Collecting MarkupSafe>=2.0 (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 44.72   Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 45.16 Collecting attrs>=22.2.0 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 45.31   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#10 45.39 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 45.52   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#10 45.62 Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 45.75   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#10 47.38 Collecting rpds-py>=0.25.0 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit>=1.35->dashguard==0.1.0)
+#10 47.56   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#10 48.03 Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai>=1.0->dashguard==0.1.0)
+#10 48.18   Downloading pyasn1-0.6.5-py3-none-any.whl.metadata (8.4 kB)
+#10 48.40 Collecting pycparser (from cffi>=2.0.0->cryptography>=38.0.3->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai>=1.0->dashguard==0.1.0)
+#10 48.46   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#10 48.64 Downloading anthropic-2.17.0-py3-none-any.whl (2.9 MB)
+#10 55.05    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.9/2.9 MB 450.2 kB/s eta 0:00:00
+#10 55.07 Downloading fastapi-0.165.2-py3-none-any.whl (160 kB)
+#10 55.28    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 160.3/160.3 kB 3.5 MB/s eta 0:00:00
+#10 55.42 Downloading google_genai-3.7.0-py3-none-any.whl (1.5 MB)
+#10 56.99    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 978.0 kB/s eta 0:00:00
+#10 57.02 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#10 57.06    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 1.8 MB/s eta 0:00:00
+#10 57.19 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#10 57.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 13.0 MB/s eta 0:00:00
+#10 57.34 Downloading matplotlib-3.11.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+#10 65.39    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 1.2 MB/s eta 0:00:00
+#10 65.42 Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+#10 83.42    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 830.1 kB/s eta 0:00:00
+#10 83.45 Downloading openai-3.65.0-py3-none-any.whl (2.5 MB)
+#10 85.62    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 1.2 MB/s eta 0:00:00
+#10 85.79 Downloading pandas-3.1.2-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.4 MB)
+#10 94.25    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 1.5 MB/s eta 0:00:00
+#10 94.37 Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#10 99.89    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 1.3 MB/s eta 0:00:00
+#10 99.92 Downloading plotly-7.2.0-py3-none-any.whl (9.7 MB)
+#10 111.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 821.7 kB/s eta 0:00:00
+#10 111.8 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+#10 112.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 494.9/494.9 kB 588.5 kB/s eta 0:00:00
+#10 112.7 Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#10 116.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 548.1 kB/s eta 0:00:00
+#10 116.9 Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+#10 117.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 411.8/411.8 kB 695.9 kB/s eta 0:00:00
+#10 117.6 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#10 119.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 432.3 kB/s eta 0:00:00
+#10 119.5 Downloading streamlit-1.68.0-py3-none-any.whl (11.4 MB)
+#10 143.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 479.2 kB/s eta 0:00:00
+#10 143.7 Downloading tenacity-9.1.4-py3-none-any.whl (28 kB)
+#10 143.7 Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+#10 143.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 kB 3.5 MB/s eta 0:00:00
+#10 143.9 Downloading uvicorn-0.55.0-py3-none-any.whl (87 kB)
+#10 144.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.5/87.5 kB 318.1 kB/s eta 0:00:00
+#10 144.3 Downloading altair-6.3.0-py3-none-any.whl (797 kB)
+#10 145.3    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.2/797.2 kB 802.7 kB/s eta 0:00:00
+#10 145.5 Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+#10 145.6 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 145.9 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 146.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 628.9 kB/s eta 0:00:00
+#10 146.2 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 146.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 1.3 MB/s eta 0:00:00
+#10 146.6 Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+#10 147.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 355.2/355.2 kB 336.8 kB/s eta 0:00:00
+#10 147.6 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#10 147.7 Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+#10 147.8 Downloading docstring_parser-0.18.0-py3-none-any.whl (22 kB)
+#10 147.9 Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+#10 164.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 400.0 kB/s eta 0:00:00
+#10 164.9 Downloading google_auth-2.63.3-py3-none-any.whl (275 kB)
+#10 165.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 275.5/275.5 kB 675.8 kB/s eta 0:00:00
+#10 165.5 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 165.7 Downloading httpx2-2.18.0-py3-none-any.whl (99 kB)
+#10 165.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99.7/99.7 kB 2.3 MB/s eta 0:00:00
+#10 165.9 Downloading httpcore2-2.18.0-py3-none-any.whl (87 kB)
+#10 165.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.1/87.1 kB 1.7 MB/s eta 0:00:00
+#10 166.1 Downloading idna-3.21-py3-none-any.whl (69 kB)
+#10 166.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.8/69.8 kB 71.2 MB/s eta 0:00:00
+#10 166.1 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#10 166.2 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#10 166.2 Downloading jiter-0.19.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (337 kB)
+#10 166.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 337.1/337.1 kB 631.3 kB/s eta 0:00:00
+#10 166.8 Downloading kiwisolver-1.5.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.4 MB)
+#10 168.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 807.1 kB/s eta 0:00:00
+#10 168.6 Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+#10 169.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.2/510.2 kB 636.1 kB/s eta 0:00:00
+#10 169.5 Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+#10 169.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.4/65.4 kB 422.1 kB/s eta 0:00:00
+#10 169.7 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#10 169.8 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#10 170.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 343.2/343.2 kB 1.2 MB/s eta 0:00:00
+#10 170.3 Downloading pyarrow-26.0.1-cp311-cp311-manylinux_2_28_x86_64.whl (55.0 MB)
+#10 225.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.0/55.0 MB 3.0 MB/s eta 0:00:00
+#10 226.0 Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)
+#10 230.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 2.8 MB/s eta 0:00:00
+#10 230.2 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#10 230.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 3.4 MB/s eta 0:00:00
+#10 230.6 Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#10 230.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.4/126.4 kB 4.4 MB/s eta 0:00:00
+#10 230.8 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#10 230.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.9/92.9 kB 4.3 MB/s eta 0:00:00
+#10 231.0 Downloading python_multipart-0.0.34-py3-none-any.whl (32 kB)
+#10 231.1 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#10 231.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 13.2 MB/s eta 0:00:00
+#10 231.1 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#10 231.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 988.3 kB/s eta 0:00:00
+#10 231.3 Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+#10 231.3 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#10 231.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.6/80.6 kB 705.5 kB/s eta 0:00:00
+#10 231.5 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 231.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 33.0 MB/s eta 0:00:00
+#10 231.5 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 231.7 Downloading watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl (116 kB)
+#10 231.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 116.1/116.1 kB 8.9 MB/s eta 0:00:00
+#10 231.7 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#10 231.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 6.9 MB/s eta 0:00:00
+#10 232.0 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#10 232.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 4.0 MB/s eta 0:00:00
+#10 232.1 Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
+#10 235.0    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 1.7 MB/s eta 0:00:00
+#10 235.3 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 235.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 1.0 MB/s eta 0:00:00
+#10 235.4 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#10 235.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.6/90.6 kB 4.0 MB/s eta 0:00:00
+#10 235.8 Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+#10 235.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 181.3/181.3 kB 8.9 MB/s eta 0:00:00
+#10 235.9 Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+#10 235.9 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#10 236.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 825.2 kB/s eta 0:00:00
+#10 236.1 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#10 236.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.2/348.2 kB 947.2 kB/s eta 0:00:00
+#10 236.6 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#10 236.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 67.5/67.5 kB 77.1 MB/s eta 0:00:00
+#10 236.6 Downloading cffi-2.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (217 kB)
+#10 237.0    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 217.8/217.8 kB 618.5 kB/s eta 0:00:00
+#10 237.0 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#10 237.2 Downloading markupsafe-3.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 237.2 Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+#10 237.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.8/84.8 kB 385.3 kB/s eta 0:00:00
+#10 237.4 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#10 237.5 Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+#10 237.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 375.4/375.4 kB 2.7 MB/s eta 0:00:00
+#10 237.7 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#10 237.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.6/62.6 kB 17.7 MB/s eta 0:00:00
+#10 237.9 Checking if build backend supports build_editable: started
+#10 238.4 Checking if build backend supports build_editable: finished with status 'done'
+#10 238.4 Building wheels for collected packages: dashguard
+#10 238.4   Building editable for dashguard (pyproject.toml): started
+#10 238.9   Building editable for dashguard (pyproject.toml): finished with status 'done'
+#10 238.9   Created wheel for dashguard: filename=dashguard-0.1.0-0.editable-py3-none-any.whl size=2977 sha256=db4cb977babb6a191a3bb491cc72361aba7910d38a22acc91cb326b512b782bf
+#10 238.9   Stored in directory: /tmp/pip-ephem-wheel-cache-yx9g18qc/wheels/57/0f/98/bb57b2b57b95807699b822a35c022f139d38a02c27922f27ce
+#10 238.9 Successfully built dashguard
+#10 239.3 Installing collected packages: websockets, watchdog, urllib3, tzdata, typing-extensions, truststore, tqdm, tenacity, sniffio, rpds-py, pyyaml, python-multipart, pyparsing, pygments, pycparser, pyasn1, pyarrow, protobuf, pluggy, pillow, numpy, narwhals, MarkupSafe, kiwisolver, jiter, itsdangerous, iniconfig, idna, h11, fonttools, docstring-parser, distro, cycler, click, charset_normalizer, certifi, attrs, annotated-types, annotated-doc, uvicorn, typing-inspection, requests, referencing, python-dateutil, pytest, pydantic-core, pyasn1-modules, plotly, opentelemetry-api, jinja2, httpcore2, httpcore, contourpy, cffi, anyio, starlette, pydeck, pydantic, pandas, matplotlib, jsonschema-specifications, httpx2, httpx, cryptography, openai, jsonschema, google-auth, fastapi, dashguard, anthropic, altair, streamlit, google-genai
+#10 267.6 Successfully installed MarkupSafe-3.0.4 altair-6.3.0 annotated-doc-0.0.7 annotated-types-0.8.0 anthropic-2.17.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 contourpy-1.3.3 cryptography-51.0.1 cycler-0.12.1 dashguard-0.1.0 distro-1.9.0 docstring-parser-0.18.0 fastapi-0.165.2 fonttools-4.69.1 google-auth-2.63.3 google-genai-3.7.0 h11-0.16.0 httpcore-1.0.9 httpcore2-2.18.0 httpx-0.28.1 httpx2-2.18.0 idna-3.21 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 jiter-0.19.0 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kiwisolver-1.5.1 matplotlib-3.11.2 narwhals-2.30.0 numpy-2.4.6 openai-3.65.0 opentelemetry-api-1.46.1 pandas-3.1.2 pillow-13.0.0 plotly-7.2.0 pluggy-1.7.0 protobuf-7.36.2 pyarrow-26.0.1 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.14.4 pydantic-core-2.50.5 pydeck-0.9.3 pygments-2.21.0 pyparsing-3.3.3 pytest-9.2.0 python-dateutil-4.0.0 python-multipart-0.0.34 pyyaml-6.0.4 referencing-0.37.0 requests-2.34.2 rpds-py-2026.9.1 sniffio-1.3.1 starlette-1.10.0 streamlit-1.68.0 tenacity-9.1.4 tqdm-4.70.1 truststore-0.10.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.55.0 watchdog-7.1.1 websockets-17.4
+#10 267.6 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#10 268.2 
+#10 268.2 [notice] A new release of pip is available: 24.0 -> 26.3
+#10 268.2 [notice] To update, run: pip install --upgrade pip
+#10 DONE 271.1s
+
+#11 [ 7/10] COPY tests ./tests
+#11 DONE 0.2s
+
+#12 [ 8/10] COPY app ./app
+#12 DONE 0.0s
+
+#13 [ 9/10] COPY Makefile README.md ./
+#13 DONE 0.0s
+
+#14 [10/10] COPY docs ./docs
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 32.1s done
+#15 exporting manifest sha256:b154c94abdabf75172f0237bb98a802e4dce984397a4dccad2994164fec6acda 0.0s done
+#15 exporting config sha256:ef2f86c44f172f20faa6198f517830cadf0951c418b7c686521ed942554a35fa 0.0s done
+#15 exporting attestation manifest sha256:65a887ad9c0fb55a2360b2f940ce513252b1cf1e553b9d8ae5f7715f80829059 0.0s done
+#15 exporting manifest list sha256:10b67884cfeb286b42af0addb67055f672303f5e3f2baefdc3e6a16f97249333 0.0s done
+#15 naming to docker.io/library/dashguard:final done
+#15 unpacking to docker.io/library/dashguard:final
+#15 unpacking to docker.io/library/dashguard:final 5.8s done
+#15 DONE 38.0s
+build exit=0
+2026-12-06T20:27:43+05:30

@@ -1,0 +1,227 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261214",
+ "seed": 20261214,
+ "domain": "manufacturing",
+ "title": "Production Performance",
+ "subtitle": "Ironbridge Plant | W42-W48 2026 | Updated 28 Nov 2026 05:25",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 2419
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 2,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 24884.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 415.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Production per line",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w2",
+     "w3"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line C",
+    "Line D",
+    "Line F",
+    "Line G",
+    "Line H"
+   ],
+   "drawn_values": [
+    4103.0,
+    3715.0,
+    4441.0,
+    6684.0,
+    5941.0
+   ],
+   "printed_labels": [
+    "4,103",
+    "3,715",
+    "4,441",
+    "6,684",
+    "5,941"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 8000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Period total: 24,884 units",
+   "color_key": "s4"
+  },
+  {
+   "id": "w2",
+   "title": "Units produced",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 24884.0,
+   "unit": "units",
+   "printed_text": "24,884",
+   "caption": "Period total",
+   "delta_text": "-2.4% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Product family summary",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)"
+   ],
+   "row_labels": [
+    "Gearboxes",
+    "Valves",
+    "Pumps",
+    "Connectors",
+    "Total"
+   ],
+   "cells": [
+    [
+     "9,957",
+     "163"
+    ],
+    [
+     "4,117",
+     "48"
+    ],
+    [
+     "5,041",
+     "90"
+    ],
+    [
+     "5,769",
+     "114"
+    ],
+    [
+     "24,884",
+     "415"
+    ]
+   ],
+   "cell_values": [
+    [
+     9957.0,
+     163.0
+    ],
+    [
+     4117.0,
+     48.0
+    ],
+    [
+     5041.0,
+     90.0
+    ],
+    [
+     5769.0,
+     114.0
+    ],
+    [
+     24884.0,
+     415.0
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 24884.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 24884.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "table.cell:4:0",
+     "value": 24884.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+== A. non-root demo (2026-12-06T20:00:51+05:30)
+docker run --rm --user 679843673:679800513 -v $PWD/AUDIT/runs/final_validated/docker:/app/runs dashguard:final
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "id": executable file not found in $PATH
+
+Run 'docker run --help' for more information
+demo exit=127 (2026-12-06T20:00:52+05:30)
+== B. two independent full-tier builds inside the pinned image (2026-12-06T20:00:52+05:30)
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "python3": executable file not found in $PATH
+
+Run 'docker run --help' for more information
+Command exited with non-zero status 127
+build_a wall=0.20s
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "python3": executable file not found in $PATH
+
+Run 'docker run --help' for more information
+Command exited with non-zero status 127
+build_b wall=0.24s
+== C. Docker->Docker byte comparison
+diff: /home/sankararao.seerapu/Documents/own/innodata/AUDIT/runs/final_validated/docker/full_a/dataset: No such file or directory
+diff: /home/sankararao.seerapu/Documents/own/innodata/AUDIT/runs/final_validated/docker/full_b/dataset: No such file or directory
+== D. Docker build vs frozen dataset
+cmp: /home/sankararao.seerapu/Documents/own/innodata/AUDIT/runs/final_validated/docker/full_a/dataset/tasks.jsonl: No such file or directory
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sankararao.seerapu/Documents/own/innodata/AUDIT/runs/final_validated/docker/full_a/dataset/manifest.json'
+== E. validation counts of the Docker-built set
+validation records: 0 failed: 0
+== F. full test suite inside the image (2026-12-06T20:00:52+05:30)
+docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "python3": executable file not found in $PATH
+
+Run 'docker run --help' for more information
+docker pytest finished (2026-12-06T20:00:52+05:30)
+DONE

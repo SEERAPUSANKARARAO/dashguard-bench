@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 648 199.44" role="img" aria-label="Stacked bars: always says consistent (baseline): Missed fault 15, Wrong probe answer 20; always faulty (majority class) (baseline): False alarm (clean flagged faulty) 12, Right panel area, wrong fault class 12, Wrong panel named 3, Wrong probe answer 14; uniform random (baseline): False alarm (clean flagged faulty) 8, Missed fault 8, Right panel area, wrong fault class 7, Wrong probe answer 22" class="dg-chart"><style>:root{--dg-ink:#191919;--dg-ink2:#666666;--dg-grid:#e7e7e7;--dg-axis:#c2c2c2;--dg-surface:#ffffff;--dg-gray:#a8adb5;--dg-s1:#257de0;--dg-s2:#f47230;--dg-s3:#00b894;--dg-s4:#f2a600;--dg-s5:#ee7fac;--dg-s6:#008a17;--dg-s7:#6a4ce2;--dg-s8:#ec4647;--dg-seq0:#cce3fd;--dg-seq1:#9dc8f7;--dg-seq2:#6aabf1;--dg-seq3:#338ced;--dg-seq4:#2370cd;--dg-seq5:#1757ac;--dg-seq6:#0e3d7e;--dg-seqt0:#191919;--dg-seqt1:#191919;--dg-seqt2:#191919;--dg-seqt3:#ffffff;--dg-seqt4:#ffffff;--dg-seqt5:#ffffff;--dg-seqt6:#ffffff;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){--dg-ink:#efefef;--dg-ink2:#9c9c9c;--dg-grid:#303030;--dg-axis:#474747;--dg-surface:#191919;--dg-gray:#6b7280;--dg-s1:#338ced;--dg-s2:#e76624;--dg-s3:#00a888;--dg-s4:#d28e05;--dg-s5:#e24d8b;--dg-s6:#0aac23;--dg-s7:#9887ef;--dg-s8:#eb6263;--dg-seq0:#16324f;--dg-seq1:#0f4a96;--dg-seq2:#1757ac;--dg-seq3:#2370cd;--dg-seq4:#338ced;--dg-seq5:#6aabf1;--dg-seq6:#9dc8f7;--dg-seqt0:#ffffff;--dg-seqt1:#ffffff;--dg-seqt2:#ffffff;--dg-seqt3:#ffffff;--dg-seqt4:#0b0b0b;--dg-seqt5:#0b0b0b;--dg-seqt6:#0b0b0b;}}
+:root[data-theme="dark"]{--dg-ink:#efefef;--dg-ink2:#9c9c9c;--dg-grid:#303030;--dg-axis:#474747;--dg-surface:#191919;--dg-gray:#6b7280;--dg-s1:#338ced;--dg-s2:#e76624;--dg-s3:#00a888;--dg-s4:#d28e05;--dg-s5:#e24d8b;--dg-s6:#0aac23;--dg-s7:#9887ef;--dg-s8:#eb6263;--dg-seq0:#16324f;--dg-seq1:#0f4a96;--dg-seq2:#1757ac;--dg-seq3:#2370cd;--dg-seq4:#338ced;--dg-seq5:#6aabf1;--dg-seq6:#9dc8f7;--dg-seqt0:#ffffff;--dg-seqt1:#ffffff;--dg-seqt2:#ffffff;--dg-seqt3:#ffffff;--dg-seqt4:#0b0b0b;--dg-seqt5:#0b0b0b;--dg-seqt6:#0b0b0b;}
+</style><title>Stacked bars: always says consistent (baseline): Missed fault 15, Wrong probe answer 20; always faulty (majority class) (baseline): False alarm (clean flagged faulty) 12, Right panel area, wrong fault class 12, Wrong panel named 3, Wrong probe answer 14; uniform random (baseline): False alarm (clean flagged faulty) 8, Missed fault 8, Right panel area, wrong fault class 7, Wrong probe answer 22</title>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 199.44 
+L 648 199.44 
+L 648 0 
+L 0 0 
+L 0 199.44 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 165.6 167.04 
+L 597.6 167.04 
+L 597.6 89.28 
+L 165.6 89.28 
+L 165.6 167.04 
+z
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 165.6 167.04 
+L 165.6 89.28 
+" clip-path="url(#pe545d1017f)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="165.6" y="178.573984" transform="rotate(-0 165.6 178.573984)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 273.6 167.04 
+L 273.6 89.28 
+" clip-path="url(#pe545d1017f)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="273.6" y="178.573984" transform="rotate(-0 273.6 178.573984)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 381.6 167.04 
+L 381.6 89.28 
+" clip-path="url(#pe545d1017f)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="381.6" y="178.573984" transform="rotate(-0 381.6 178.573984)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 489.6 167.04 
+L 489.6 89.28 
+" clip-path="url(#pe545d1017f)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="489.6" y="178.573984" transform="rotate(-0 489.6 178.573984)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 597.6 167.04 
+L 597.6 89.28 
+" clip-path="url(#pe545d1017f)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="597.6" y="178.573984" transform="rotate(-0 597.6 178.573984)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_6">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(62.005031 100.776572)">always says consistent</text>
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(117.867406 111.098924)">(baseline)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(34.525344 126.696572)">always faulty (majority class)</text>
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(117.867406 137.018924)">(baseline)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="160.6" y="157.347328" transform="rotate(-0 160.6 157.347328)">uniform random (baseline)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 165.6 167.04 
+L 165.6 89.28 
+" style="fill: none; stroke: var(--dg-axis, #c2c2c2); stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 165.6 96.0192 
+L 348.742857 96.0192 
+L 348.742857 108.4608 
+L 165.6 108.4608 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s2, #f47230)"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 350.742857 96.0192 
+L 595.6 96.0192 
+L 595.6 108.4608 
+L 350.742857 108.4608 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s5, #ee7fac)"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink2, #666666)" x="602.784" y="104.473984" transform="rotate(-0 602.784 104.473984)">35 errors</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 165.6 121.9392 
+L 290.039024 121.9392 
+L 290.039024 134.3808 
+L 165.6 134.3808 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s1, #257de0)"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 292.039024 121.9392 
+L 416.478049 121.9392 
+L 416.478049 134.3808 
+L 292.039024 134.3808 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s3, #00b894)"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 418.478049 121.9392 
+L 448.087805 121.9392 
+L 448.087805 134.3808 
+L 418.478049 134.3808 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s4, #f2a600)"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 450.087805 121.9392 
+L 595.6 121.9392 
+L 595.6 134.3808 
+L 450.087805 134.3808 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s5, #ee7fac)"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink2, #666666)" x="602.784" y="130.393984" transform="rotate(-0 602.784 130.393984)">41 errors</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 165.6 147.8592 
+L 240.4 147.8592 
+L 240.4 160.3008 
+L 165.6 160.3008 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s1, #257de0)"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 242.4 147.8592 
+L 317.2 147.8592 
+L 317.2 160.3008 
+L 242.4 160.3008 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s2, #f47230)"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 319.2 147.8592 
+L 384.4 147.8592 
+L 384.4 160.3008 
+L 319.2 160.3008 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s3, #00b894)"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 386.4 147.8592 
+L 595.6 147.8592 
+L 595.6 160.3008 
+L 386.4 160.3008 
+z
+" clip-path="url(#pe545d1017f)" style="fill: var(--dg-s5, #ee7fac)"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink2, #666666)" x="602.784" y="156.313984" transform="rotate(-0 602.784 156.313984)">45 errors</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="257.171429" y="104.370078" transform="rotate(-0 257.171429 104.370078)">15</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="473.171429" y="104.370078" transform="rotate(-0 473.171429 104.370078)">20</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="227.819512" y="130.290078" transform="rotate(-0 227.819512 130.290078)">12</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="354.258537" y="130.290078" transform="rotate(-0 354.258537 130.290078)">12</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="522.843902" y="130.290078" transform="rotate(-0 522.843902 130.290078)">14</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="203" y="156.210078" transform="rotate(-0 203 156.210078)">8</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="279.8" y="156.210078" transform="rotate(-0 279.8 156.210078)">8</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="351.8" y="156.210078" transform="rotate(-0 351.8 156.210078)">7</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-surface, #ffffff)" x="491" y="156.210078" transform="rotate(-0 491 156.210078)">22</text>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_14">
+    <path d="M 169.04 10.564656 
+L 174.2 10.564656 
+L 179.36 10.564656 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m4abfabea71" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m4abfabea71" x="174.2" y="10.564656" style="fill: var(--dg-s1, #257de0); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="183.66" y="13.574656" transform="rotate(-0 183.66 13.574656)">False alarm (clean flagged faulty)</text>
+   </g>
+   <g id="line2d_15">
+    <path d="M 169.04 23.465328 
+L 174.2 23.465328 
+L 179.36 23.465328 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m154d93ec40" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m154d93ec40" x="174.2" y="23.465328" style="fill: var(--dg-s2, #f47230); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="183.66" y="26.475328" transform="rotate(-0 183.66 26.475328)">Missed fault</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 169.04 36.366 
+L 174.2 36.366 
+L 179.36 36.366 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m156cad7808" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m156cad7808" x="174.2" y="36.366" style="fill: var(--dg-s3, #00b894); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="183.66" y="39.376" transform="rotate(-0 183.66 39.376)">Right panel area, wrong fault class</text>
+   </g>
+   <g id="line2d_17">
+    <path d="M 169.04 49.266672 
+L 174.2 49.266672 
+L 179.36 49.266672 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="ma75c7ed764" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#ma75c7ed764" x="174.2" y="49.266672" style="fill: var(--dg-s4, #f2a600); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="183.66" y="52.276672" transform="rotate(-0 183.66 52.276672)">Wrong panel named</text>
+   </g>
+   <g id="line2d_18">
+    <path d="M 345.192187 10.564656 
+L 350.352188 10.564656 
+L 355.512187 10.564656 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m43a7eb46ef" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m43a7eb46ef" x="350.352188" y="10.564656" style="fill: var(--dg-s5, #ee7fac); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="359.812187" y="13.574656" transform="rotate(-0 359.812187 13.574656)">Wrong probe answer</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 345.192187 23.465328 
+L 350.352188 23.465328 
+L 355.512187 23.465328 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m00c63728be" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m00c63728be" x="350.352188" y="23.465328" style="fill: var(--dg-s6, #008a17); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="359.812187" y="26.475328" transform="rotate(-0 359.812187 26.475328)">Unusable answer format</text>
+   </g>
+   <g id="line2d_20">
+    <path d="M 345.192187 36.366 
+L 350.352188 36.366 
+L 355.512187 36.366 
+" style="fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mb313724540" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#mb313724540" x="350.352188" y="36.366" style="fill: var(--dg-s7, #6a4ce2); stroke: #000000; stroke-opacity: 0; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink, #191919)" x="359.812187" y="39.376" transform="rotate(-0 359.812187 39.376)">No answer (empty or API error)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe545d1017f">
+   <rect x="165.6" y="89.28" width="432" height="77.76"/>
+  </clipPath>
+ </defs>
+</svg>

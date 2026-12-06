@@ -1,0 +1,23 @@
+# 12. Documentation changelog
+
+Date: 2026-12-06. Pre-change copies: `logs/README.pre_audit.md`, `logs/TECHNICAL_EXPLANATION.pre_audit.md`; every other file is in `innodata_pre_audit_20261206.tgz`. Rule: a document may be narrowed or corrected, never made to claim more than the evidence in `AUDIT/` supports.
+
+| Document | Change | Finding |
+|---|---|---|
+| `README.md` | Scenario line: themes and complexity stated as they are. The "Every task needs vision" bullet replaced by "Vision need is measured, not assumed" with the 48 pixel-only audits and the 123 / 106 / 67 split. Independent-answer bullet states that printed text is compared with the renderer's record, not OCR, and names the red-team finding. Mutation bullet: "about 25 distinct mutation types, sampled, development-set". Variation bullet lists its limits (2 of 4 base themes, complexity 1 clean-only, 120 scenarios). Results: "Vision matters most for the pixel-only faults"; new "Scorer correction" bullet. Quick start timings (about a minute on 8 workers; tests 3 to 6 min). Test count 864; `AUDIT/` row. Determinism section scoped (same pinned stack; tasks identical across stacks, pixels differ; FreeType cause; Docker data validates). | F-03, F-04, F-07, F-02, F-05, D-03, VIS-F1, ARCH-02 |
+| `docs/TECHNICAL_EXPLANATION.md` | s1: AWS wording (one team, permission/filter/rendering failures, up to 72 h); positioning paragraph rewritten (not first at planting, clean controls, answers from data; narrow combination; limited-search hedge); related-work table with authors and venues (MMIR, ScreenProof, Misleading ChartQA, Misviz, Beyond Single Plots added). s4: independence precisely stated, B11, mutation kinds, human review 0 of 100, repro scope. s5 rewritten: "No, and we do not claim it", measured composition and per-condition results. s6: legend-swap element rule. s10: variation limits, reproducibility scope, failed calls scored wrong, truncated replies, protocol differences, Console hints. s8: transposition share. s11 timing. New s12: internal review summary. | F-04, F-03, F-02, F-07, F-01, D-03, D-12, 10_RESEARCH_POSITIONING |
+| `docs/DECLARATIONS.md` | Independence wording; Anthropic and OpenAI providers "never run live", Gemini and OpenRouter run live (the old paragraph said Gemini was not run); related work list and verification statement (replaces the pointer to `CLAUDE.md`); new s6 declares the 6 Dec review agents (no evaluation, no content, no judging). | D-06 |
+| `docs/ARCHITECTURE.md` | Byte-identity qualified to the build environment; independence sentence precise; new notes on the legend-swap scoring rule and Console answer-key hygiene. | D-03, F-04, ARCH-02, ARCH-06 |
+| `docs/DEMO_SCRIPT.md` | Replaced by the corrected script (`16_FINAL_DEMO_SCRIPT.md`): claims to avoid, backup plan, timings. Original in `logs/DEMO_SCRIPT.pre_audit.md`. | F-04, F-03 |
+| `CLAUDE.md` | Status block updated: Final deck, audit outcome, what changed, what the team still has to do. Original in `logs/CLAUDE.pre_audit.md`. | F-12 |
+| `Dockerfile`, `constraints.txt`, `pyproject.toml` | See `09_IMPLEMENTATION_CHANGELOG.md` (`httpx` added to the `dev` extra and pinned; in-image test result 861 of 864 documented in README, technical explanation s10 and `CLAUDE.md`). | D-03, D-08, D-13 |
+| Console text (`app.js`, `api.py`), report generator (`report/build.py`), regenerated `runs/full/report` and `runs/hard/report` | Same narrowing as the deck: printed text compared with the renderer's record (not OCR), geometry and colour re-measured, identical only on one pinned stack. See `09_IMPLEMENTATION_CHANGELOG.md` "Late wording fix". | F-04, D-03 |
+| `demo/` (new) | Captioned walkthrough video of real runs, subtitles, narration text, regeneration script. No voice-over at audit time (an ElevenLabs AI voice-over version was added later, see `demo/voiceover/`). | F-01 (video) |
+| `deck/deck_inputs.json` (new), `deck/template/fonts/*.ttf` | Team name, video link and review count come from one input file and the review sheets; static League Spartan TTFs from the template's bundled font. | open team items |
+| `deck/` | Final deck and builder; superseded decks archived. See `13_SLIDE_BY_SLIDE_CHANGELOG.md`. | many |
+
+## Statements verified and left unchanged
+Seed `20261204` and `20261205`; counts 296 / 193 / 152 / 144 and 151 / 118 / 103 / 48; 80 faulty and 72 clean audits; 12 probe templates; mutation 779 and 768; model accuracies; the integrity rules; the claim that no model writes or judges anything.
+
+## Not documented because it does not exist
+A human-review result, a walkthrough video, a live run of the Anthropic or OpenAI providers, any OCR step.

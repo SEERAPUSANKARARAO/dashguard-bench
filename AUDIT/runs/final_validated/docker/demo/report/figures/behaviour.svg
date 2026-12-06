@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 648 151.2" role="img" aria-label="Behaviour measures with 95% intervals. Clean false alarms
+(lower is better) / Clean false alarms
+(lower is better): always says consistent (baseline) 0%, always faulty (majority class) (baseline) 100%, uniform random (baseline) 67%; Names the right panel
+(given detected) / Names the right panel
+(given detected): always faulty (majority class) (baseline) 0%, uniform random (baseline) 0%; Relevant-change
+sensitivity / Relevant-change
+sensitivity: always says consistent (baseline) 0%, always faulty (majority class) (baseline) 0%, uniform random (baseline) 20%; Irrelevant-change
+invariance / Irrelevant-change
+invariance: always says consistent (baseline) 100%, always faulty (majority class) (baseline) 100%, uniform random (baseline) 40%" class="dg-chart"><style>:root{--dg-ink:#191919;--dg-ink2:#666666;--dg-grid:#e7e7e7;--dg-axis:#c2c2c2;--dg-surface:#ffffff;--dg-gray:#a8adb5;--dg-s1:#257de0;--dg-s2:#f47230;--dg-s3:#00b894;--dg-s4:#f2a600;--dg-s5:#ee7fac;--dg-s6:#008a17;--dg-s7:#6a4ce2;--dg-s8:#ec4647;--dg-seq0:#cce3fd;--dg-seq1:#9dc8f7;--dg-seq2:#6aabf1;--dg-seq3:#338ced;--dg-seq4:#2370cd;--dg-seq5:#1757ac;--dg-seq6:#0e3d7e;--dg-seqt0:#191919;--dg-seqt1:#191919;--dg-seqt2:#191919;--dg-seqt3:#ffffff;--dg-seqt4:#ffffff;--dg-seqt5:#ffffff;--dg-seqt6:#ffffff;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){--dg-ink:#efefef;--dg-ink2:#9c9c9c;--dg-grid:#303030;--dg-axis:#474747;--dg-surface:#191919;--dg-gray:#6b7280;--dg-s1:#338ced;--dg-s2:#e76624;--dg-s3:#00a888;--dg-s4:#d28e05;--dg-s5:#e24d8b;--dg-s6:#0aac23;--dg-s7:#9887ef;--dg-s8:#eb6263;--dg-seq0:#16324f;--dg-seq1:#0f4a96;--dg-seq2:#1757ac;--dg-seq3:#2370cd;--dg-seq4:#338ced;--dg-seq5:#6aabf1;--dg-seq6:#9dc8f7;--dg-seqt0:#ffffff;--dg-seqt1:#ffffff;--dg-seqt2:#ffffff;--dg-seqt3:#ffffff;--dg-seqt4:#0b0b0b;--dg-seqt5:#0b0b0b;--dg-seqt6:#0b0b0b;}}
+:root[data-theme="dark"]{--dg-ink:#efefef;--dg-ink2:#9c9c9c;--dg-grid:#303030;--dg-axis:#474747;--dg-surface:#191919;--dg-gray:#6b7280;--dg-s1:#338ced;--dg-s2:#e76624;--dg-s3:#00a888;--dg-s4:#d28e05;--dg-s5:#e24d8b;--dg-s6:#0aac23;--dg-s7:#9887ef;--dg-s8:#eb6263;--dg-seq0:#16324f;--dg-seq1:#0f4a96;--dg-seq2:#1757ac;--dg-seq3:#2370cd;--dg-seq4:#338ced;--dg-seq5:#6aabf1;--dg-seq6:#9dc8f7;--dg-seqt0:#ffffff;--dg-seqt1:#ffffff;--dg-seqt2:#ffffff;--dg-seqt3:#ffffff;--dg-seqt4:#0b0b0b;--dg-seqt5:#0b0b0b;--dg-seqt6:#0b0b0b;}
+</style><title>Behaviour measures with 95% intervals. Clean false alarms
+(lower is better) / Clean false alarms
+(lower is better): always says consistent (baseline) 0%, always faulty (majority class) (baseline) 100%, uniform random (baseline) 67%; Names the right panel
+(given detected) / Names the right panel
+(given detected): always faulty (majority class) (baseline) 0%, uniform random (baseline) 0%; Relevant-change
+sensitivity / Relevant-change
+sensitivity: always says consistent (baseline) 0%, always faulty (majority class) (baseline) 0%, uniform random (baseline) 20%; Irrelevant-change
+invariance / Irrelevant-change
+invariance: always says consistent (baseline) 100%, always faulty (majority class) (baseline) 100%, uniform random (baseline) 40%</title>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 151.2 
+L 648 151.2 
+L 648 0 
+L 0 0 
+L 0 151.2 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 165.6 122.4 
+L 252.9 122.4 
+L 252.9 36 
+L 165.6 36 
+L 165.6 122.4 
+z
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 168.070755 122.4 
+L 168.070755 36 
+" clip-path="url(#p12f6297a62)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="168.070755" y="133.933984" transform="rotate(-0 168.070755 133.933984)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 209.25 122.4 
+L 209.25 36 
+" clip-path="url(#p12f6297a62)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="209.25" y="133.933984" transform="rotate(-0 209.25 133.933984)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 250.429245 122.4 
+L 250.429245 36 
+" clip-path="url(#p12f6297a62)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="250.429245" y="133.933984" transform="rotate(-0 250.429245 133.933984)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_4">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(62.005031 48.936572)">always says consistent</text>
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(117.867406 59.258924)">(baseline)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(34.525344 77.736572)">always faulty (majority class)</text>
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(117.867406 88.058924)">(baseline)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_6">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="160.6" y="111.267328" transform="rotate(-0 160.6 111.267328)">uniform random (baseline)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 165.6 122.4 
+L 165.6 36 
+" style="fill: none; stroke: var(--dg-axis, #c2c2c2); stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 168.070755 50.4 
+L 188.042195 50.4 
+" clip-path="url(#p12f6297a62)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 230.457805 79.2 
+L 250.429245 79.2 
+" clip-path="url(#p12f6297a62)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 200.2418 108 
+L 239.053883 108 
+" clip-path="url(#p12f6297a62)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <defs>
+     <path id="mf6d680984d" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </defs>
+    <g>
+     <use xlink:href="#mf6d680984d" x="168.070755" y="50.4" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <g>
+     <use xlink:href="#mf6d680984d" x="250.429245" y="79.2" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <g>
+     <use xlink:href="#mf6d680984d" x="222.976415" y="108" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 288.9 122.4 
+L 376.2 122.4 
+L 376.2 36 
+L 288.9 36 
+L 288.9 122.4 
+z
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_16">
+      <path d="M 291.370755 122.4 
+L 291.370755 36 
+" clip-path="url(#p8e86f67711)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_7">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="291.370755" y="133.933984" transform="rotate(-0 291.370755 133.933984)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_18">
+      <path d="M 332.55 122.4 
+L 332.55 36 
+" clip-path="url(#p8e86f67711)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_8">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="332.55" y="133.933984" transform="rotate(-0 332.55 133.933984)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_20">
+      <path d="M 373.729245 122.4 
+L 373.729245 36 
+" clip-path="url(#p8e86f67711)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_9">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="373.729245" y="133.933984" transform="rotate(-0 373.729245 133.933984)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_22"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_24"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 291.370755 79.2 
+L 308.162276 79.2 
+" clip-path="url(#p8e86f67711)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 291.370755 108 
+L 320.552875 108 
+" clip-path="url(#p8e86f67711)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_27">
+    <g>
+     <use xlink:href="#mf6d680984d" x="291.370755" y="79.2" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <g>
+     <use xlink:href="#mf6d680984d" x="291.370755" y="108" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_5">
+    <path d="M 412.2 122.4 
+L 499.5 122.4 
+L 499.5 36 
+L 412.2 36 
+L 412.2 122.4 
+z
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_7">
+     <g id="line2d_29">
+      <path d="M 414.670755 122.4 
+L 414.670755 36 
+" clip-path="url(#p36a185f44d)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30"/>
+     <g id="text_10">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="414.670755" y="133.933984" transform="rotate(-0 414.670755 133.933984)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_31">
+      <path d="M 455.85 122.4 
+L 455.85 36 
+" clip-path="url(#p36a185f44d)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32"/>
+     <g id="text_11">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="455.85" y="133.933984" transform="rotate(-0 455.85 133.933984)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_33">
+      <path d="M 497.029245 122.4 
+L 497.029245 36 
+" clip-path="url(#p36a185f44d)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34"/>
+     <g id="text_12">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="497.029245" y="133.933984" transform="rotate(-0 497.029245 133.933984)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_35"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_36"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_37"/>
+    </g>
+   </g>
+   <g id="line2d_38">
+    <path d="M 414.670755 50.4 
+L 437.527937 50.4 
+" clip-path="url(#p36a185f44d)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 414.670755 79.2 
+L 437.527937 79.2 
+" clip-path="url(#p36a185f44d)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 419.339011 108 
+L 456.660204 108 
+" clip-path="url(#p36a185f44d)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_41">
+    <g>
+     <use xlink:href="#mf6d680984d" x="414.670755" y="50.4" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_42">
+    <g>
+     <use xlink:href="#mf6d680984d" x="414.670755" y="79.2" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_43">
+    <g>
+     <use xlink:href="#mf6d680984d" x="431.142453" y="108" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_6">
+    <path d="M 535.5 122.4 
+L 622.8 122.4 
+L 622.8 36 
+L 535.5 36 
+L 535.5 122.4 
+z
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_10">
+     <g id="line2d_44">
+      <path d="M 537.970755 122.4 
+L 537.970755 36 
+" clip-path="url(#pcb7701fef7)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_45"/>
+     <g id="text_13">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="537.970755" y="133.933984" transform="rotate(-0 537.970755 133.933984)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_46">
+      <path d="M 579.15 122.4 
+L 579.15 36 
+" clip-path="url(#pcb7701fef7)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_47"/>
+     <g id="text_14">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="579.15" y="133.933984" transform="rotate(-0 579.15 133.933984)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_48">
+      <path d="M 620.329245 122.4 
+L 620.329245 36 
+" clip-path="url(#pcb7701fef7)" style="fill: none; stroke: var(--dg-grid, #e7e7e7); stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_49"/>
+     <g id="text_15">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink2, #666666)" x="620.329245" y="133.933984" transform="rotate(-0 620.329245 133.933984)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_50"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_51"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_52"/>
+    </g>
+   </g>
+   <g id="line2d_53">
+    <path d="M 584.545925 50.4 
+L 620.329245 50.4 
+" clip-path="url(#pcb7701fef7)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 584.545925 79.2 
+L 620.329245 79.2 
+" clip-path="url(#pcb7701fef7)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 547.657824 108 
+L 601.327142 108 
+" clip-path="url(#pcb7701fef7)" style="fill: none; stroke: var(--dg-gray, #a8adb5); stroke-opacity: 0.9; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_56">
+    <g>
+     <use xlink:href="#mf6d680984d" x="620.329245" y="50.4" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_57">
+    <g>
+     <use xlink:href="#mf6d680984d" x="620.329245" y="79.2" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_58">
+    <g>
+     <use xlink:href="#mf6d680984d" x="570.914151" y="108" style="fill: var(--dg-gray, #a8adb5); stroke: var(--dg-surface, #ffffff); stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(165.6 17.171188)">Clean false alarms</text>
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(165.6 26.555266)">(lower is better)</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(288.9 16.304469)">Names the right panel</text>
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(288.9 26.194469)">(given detected)</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(412.2 16.304469)">Relevant-change</text>
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(412.2 26.194469)">sensitivity</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(535.5 16.304469)">Irrelevant-change</text>
+   <text style="font-weight: 700; font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink2, #666666)" transform="translate(535.5 27.061188)">invariance</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p12f6297a62">
+   <rect x="165.6" y="36" width="87.3" height="86.4"/>
+  </clipPath>
+  <clipPath id="p8e86f67711">
+   <rect x="288.9" y="36" width="87.3" height="86.4"/>
+  </clipPath>
+  <clipPath id="p36a185f44d">
+   <rect x="412.2" y="36" width="87.3" height="86.4"/>
+  </clipPath>
+  <clipPath id="pcb7701fef7">
+   <rect x="535.5" y="36" width="87.3" height="86.4"/>
+  </clipPath>
+ </defs>
+</svg>

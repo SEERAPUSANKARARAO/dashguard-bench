@@ -1,0 +1,21 @@
+Render-geometry tests under three rendering stacks (6 Dec 2026, same source tree, same tests, no thresholds changed)
+
+stack                                               Matplotlib  FreeType  how run                                                result
+build environment (conda, Python 3.13)              3.10.6      2.13.3    `python3 -m pytest` (whole suite)                       864 passed, 0 failed
+pip wheels pinned to the frozen versions            3.10.6      2.6.1     the three tests only (venv with pytest installed)       test_no_text_text_overlap PASSED;
+  (scratchpad venv_pin: NumPy 2.3.5, Pillow 12.0.0)                                                                                test_sweep_no_overlap_... FAILED (a 10.5 px high text box < 11 px, spec d101);
+                                                                                                                                  test_line_points_and_end_label_colours FAILED (a line point not found)
+Docker image dashguard:final (Python 3.11, pip)     3.11.2      2.14.3    `python3 -m pytest` (whole suite, non-root)             864 run, 861 passed, 3 failed:
+                                                                                                                                  tests/render/test_meta.py::test_no_text_text_overlap
+                                                                                                                                    (stress_one_cell: '0' vs 'Press 1' overlap 2.3 px x 0.78 px)
+                                                                                                                                  tests/render/test_sweep.py::test_sweep_no_overlap_nothing_outside_canvas_or_panel
+                                                                                                                                    (spec d323: '0' vs 'Memphis Hub' overlap 3.9 px x 0.78 px)
+                                                                                                                                  tests/validate/test_helpers.py::test_line_points_and_end_label_colours
+                                                                                                                                    (South hall, last point not located: None, local result is "estimated")
+
+Reading: the same Matplotlib version (3.10.6) passes with FreeType 2.13.3 and fails with FreeType 2.6.1, so the cause is the FreeType build (text extents and anti-aliasing), not the Matplotlib version. The failing tests assert pixel-level text geometry on test-generated specs (a 60-spec sweep, one stress spec, one test render), not on the shipped dataset.
+
+The shipped datasets rendered by the image are not affected by the same invariants:
+  standard tier built in the image: 296 of 296 validate, 0 rejected, tasks.jsonl identical to the frozen set, 193 images with 18,754 text boxes: 0 overlapping pairs, 0 outside the canvas
+  hard tier built in the image:     151 of 151 validate, 0 rejected, tasks.jsonl identical to the frozen set, 118 images: 0 overlapping pairs, 0 outside the canvas
+  (scan: the same overlap rule as test_no_text_text_overlap applied to render_meta/*.json; script kept at AUDIT/tools/overlap_scan.py)

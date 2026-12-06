@@ -1,0 +1,36 @@
+== A. non-root demo (2026-12-06T20:08:55+05:30)
+docker run --rm --user 679843673:679800513 -v $PWD/AUDIT/runs/final_validated/docker:/app/runs dashguard:final
+uid=679843673 gid=679800513 groups=679800513
+demo exit=0 (2026-12-06T20:09:53+05:30)
+== B. two independent full-tier builds inside the pinned image (2026-12-06T20:09:53+05:30)
+built 296 task drafts from 72 groups (0 build errors)
+rendered 193 images (0 failures)
+validated: 296 accepted, 0 rejected
+dataset written to /app/runs/full_a/dataset: 296 tasks, 193 unique images
+OK dataset: /app/runs/full_a/dataset
+build_a wall=27.61s
+built 296 task drafts from 72 groups (0 build errors)
+rendered 193 images (0 failures)
+validated: 296 accepted, 0 rejected
+dataset written to /app/runs/full_b/dataset: 296 tasks, 193 unique images
+OK dataset: /app/runs/full_b/dataset
+build_b wall=28.37s
+== C. Docker->Docker byte comparison
+IDENTICAL: full_a vs full_b (all dataset files)
+== D. Docker build vs frozen dataset
+tasks.jsonl identical to frozen
+docker manifest rejected/build_errors: {'n_rejected': None, 'rejected': None, 'build_errors': None, 'n_tasks': 296, 'n_images': None}
+images identical to frozen: 0 different: 193
+== E. validation counts of the Docker-built set
+validation records: 296 failed: 0
+== F. full test suite inside the image (2026-12-06T20:10:50+05:30)
+  /app/dashguard/render/painter.py:75: MatplotlibDeprecationWarning: The _kerning_factor parameter was deprecated in Matplotlib 3.11 and will be removed in 3.13.
+    bb = t.get_window_extent(self.renderer)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/render/test_meta.py::test_no_text_text_overlap - AssertionError:...
+FAILED tests/render/test_sweep.py::test_sweep_no_overlap_nothing_outside_canvas_or_panel
+FAILED tests/validate/test_helpers.py::test_line_points_and_end_label_colours
+docker pytest finished (2026-12-06T20:14:24+05:30)
+DONE

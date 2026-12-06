@@ -1,0 +1,16 @@
+{
+  "full": {
+    "n_audits": 152,
+    "majority_prior": 0.474,
+    "predictor_accuracy_before_fix__capabilities_difficulty_evidence": 0.908,
+    "predictor_accuracy_after_fix__difficulty_only": 0.487,
+    "predictor_accuracy_after_fix__difficulty_theme_domain": 0.388
+  },
+  "hard": {
+    "n_audits": 103,
+    "majority_prior": 0.466,
+    "predictor_accuracy_before_fix__capabilities_difficulty_evidence": 0.922,
+    "predictor_accuracy_after_fix__difficulty_only": 0.495,
+    "predictor_accuracy_after_fix__difficulty_theme_domain": 0.175
+  }
+}

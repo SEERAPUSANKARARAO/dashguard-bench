@@ -1,0 +1,236 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261215-nolabels",
+ "seed": 20261215,
+ "domain": "retail",
+ "title": "Merchandising Dashboard",
+ "subtitle": "Central Region | W11-W18 2026 | Updated 02 May 2026 10:10",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 7914
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 2,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "orders",
+   "name": "Orders placed",
+   "unit": "orders",
+   "value": 97510.0
+  },
+  {
+   "id": "cancelled",
+   "name": "Cancelled orders",
+   "unit": "orders",
+   "value": 5374.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Orders split by category",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "orders",
+    "content_also_in": [
+     "w2",
+     "w3"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Electronics",
+    "Home & Garden",
+    "Toys",
+    "Sports",
+    "Footwear"
+   ],
+   "drawn_values": [
+    16817.0,
+    8882.0,
+    20354.0,
+    32542.0,
+    18915.0
+   ],
+   "printed_labels": [
+    "16,817",
+    "8,882",
+    "20,354",
+    "32,542",
+    "18,915"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Orders",
+   "unit": "orders",
+   "y_max": 40000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0
+   ],
+   "horizontal": false,
+   "metric_id": "orders",
+   "annotation_text": "Total: 97,510 orders",
+   "color_key": "s3"
+  },
+  {
+   "id": "w2",
+   "title": "Orders placed",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "orders",
+   "value": 97510.0,
+   "unit": "orders",
+   "printed_text": "97,510",
+   "caption": "Period total",
+   "delta_text": "-5.2% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Orders and cancellations per region",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0
+    ],
+    "metric_ids": [
+     "orders",
+     "cancelled"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Orders",
+    "Cancelled"
+   ],
+   "row_labels": [
+    "East",
+    "West",
+    "Central",
+    "Coastal",
+    "Highlands",
+    "Total"
+   ],
+   "cells": [
+    [
+     "37,867",
+     "2,131"
+    ],
+    [
+     "7,889",
+     "505"
+    ],
+    [
+     "11,767",
+     "595"
+    ],
+    [
+     "20,949",
+     "1,482"
+    ],
+    [
+     "19,038",
+     "661"
+    ],
+    [
+     "97,510",
+     "5,374"
+    ]
+   ],
+   "cell_values": [
+    [
+     37867.0,
+     2131.0
+    ],
+    [
+     7889.0,
+     505.0
+    ],
+    [
+     11767.0,
+     595.0
+    ],
+    [
+     20949.0,
+     1482.0
+    ],
+    [
+     19038.0,
+     661.0
+    ],
+    [
+     97510.0,
+     5374.0
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "orders",
+   "reps": [
+    {
+     "widget_id": "w3",
+     "slot": "table.cell:5:0",
+     "value": 97510.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 97510.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 97510.0,
+     "text_template": "Total: {v} orders",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

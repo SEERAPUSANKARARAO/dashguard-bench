@@ -1,0 +1,1244 @@
+{
+ "_meta": {
+  "generated_by": "independent audit agent 03 (read-only on repo; scratch copies only)",
+  "date": "2026-12-06",
+  "source": "recomputed from runs/{full,hard}/dataset/*, manifest.json, validation_mutation.json, repro.json, human_review/review.csv; not from README/docs"
+ },
+ "full": {
+  "counts": {
+   "n_tasks": 296,
+   "unique_task_ids": 296,
+   "by_family": {
+    "audit": 152,
+    "probe": 144
+   },
+   "by_variant": {
+    "clean_twin": 60,
+    "base": 216,
+    "restyled": 20
+   },
+   "audit_clean": 72,
+   "audit_faulty": 80,
+   "n_unique_image_paths_referenced": 193,
+   "n_image_files_on_disk": 193,
+   "n_distinct_sha256": 193,
+   "n_groups": 72,
+   "n_probe_templates": 12,
+   "n_distinct_scenario_signatures": 72,
+   "n_distinct_domain_title_pairs": 12
+  },
+  "audit": {
+   "audit_by_fault_type_all": {
+    "blank_panel": 16,
+    "label_geometry_mismatch": 16,
+    "legend_swap": 16,
+    "none": 72,
+    "status_threshold_mismatch": 16,
+    "value_mismatch": 16
+   },
+   "audit_by_fault_type_x_variant": {
+    "blank_panel|base": 12,
+    "blank_panel|restyled": 4,
+    "label_geometry_mismatch|base": 12,
+    "label_geometry_mismatch|restyled": 4,
+    "legend_swap|base": 12,
+    "legend_swap|restyled": 4,
+    "none|base": 12,
+    "none|clean_twin": 60,
+    "status_threshold_mismatch|base": 12,
+    "status_threshold_mismatch|restyled": 4,
+    "value_mismatch|base": 12,
+    "value_mismatch|restyled": 4
+   },
+   "audit_by_domain": {
+    "logistics": 44,
+    "manufacturing": 64,
+    "retail": 44
+   },
+   "audit_by_theme": {
+    "contrast": 69,
+    "dark": 7,
+    "light": 70,
+    "warm": 6
+   },
+   "audit_by_complexity": {
+    "1": 6,
+    "2": 73,
+    "3": 73
+   },
+   "audit_by_difficulty": {
+    "2": 14,
+    "3": 46,
+    "4": 71,
+    "5": 21
+   },
+   "audit_faulty_visual_only": 48,
+   "audit_faulty_by_type_visual": {
+    "legend_swap": 16,
+    "label_geometry_mismatch": 16,
+    "status_threshold_mismatch": 16
+   },
+   "audit_answer_vs_record_disagreements": 0
+  },
+  "probe": {
+   "probe_by_template": {
+    "bar_argmax": 13,
+    "bar_compare": 13,
+    "bar_read_value": 18,
+    "line_peak": 6,
+    "line_series_colour": 10,
+    "line_value_at": 15,
+    "read_kpi": 10,
+    "status_colour_of": 5,
+    "status_count": 13,
+    "table_argmax": 12,
+    "table_count_above": 15,
+    "table_lookup": 14
+   },
+   "bool_probe_answer_true": 4,
+   "bool_probe_n": 13,
+   "choice_probe_answer_position": {
+    "5": 1,
+    "3": 7,
+    "1": 8,
+    "0": 10,
+    "7": 3,
+    "6": 3,
+    "2": 12,
+    "8": 1,
+    "4": 1
+   },
+   "blind_distinct_probe_question_texts": 142
+  },
+  "distributions_all_tasks": {
+   "by_domain": {
+    "logistics": 92,
+    "manufacturing": 112,
+    "retail": 92
+   },
+   "by_theme": {
+    "contrast": 141,
+    "dark": 7,
+    "light": 142,
+    "warm": 6
+   },
+   "by_complexity": {
+    "1": 18,
+    "2": 139,
+    "3": 139
+   },
+   "by_difficulty": {
+    "1": 4,
+    "2": 61,
+    "3": 89,
+    "4": 115,
+    "5": 27
+   },
+   "by_answer_kind": {
+    "audit": 152,
+    "bool": 13,
+    "count": 28,
+    "choice": 46,
+    "number": 57
+   }
+  },
+  "images": {
+   "referenced_missing": [],
+   "orphan_files": [],
+   "sha256_mismatch_vs_render_meta": [],
+   "render_meta_missing": [],
+   "exact_duplicate_image_groups": [],
+   "image_dims": {
+    "1600x1000": 193
+   },
+   "png_info_keys_first50": {},
+   "tasks_per_image_hist": {
+    "1": 110,
+    "2": 63,
+    "3": 20
+   },
+   "images_used_only_by_audits": 72,
+   "images_used_only_by_probes": 41,
+   "images_shared_audit_probe": 80,
+   "specs_on_disk": 193,
+   "render_meta_on_disk": 193
+  },
+  "near_duplicates": {
+   "faulty_vs_clean_twin_pixel_diff_fraction": {
+    "min": 7.5625e-05,
+    "median": 0.00038687499999999996,
+    "max": 0.098325625
+   },
+   "twin_pixel_diff_median_by_fault": {
+    "label_geometry_mismatch": 0.0024,
+    "status_threshold_mismatch": 0.0004,
+    "blank_panel": 0.0332,
+    "legend_swap": 0.0003,
+    "value_mismatch": 0.0002
+   },
+   "base_vs_restyled_pixel_diff_fraction": {
+    "n": 20,
+    "min": 0.266845625,
+    "median": 0.9894728125000001,
+    "max": 1.0
+   },
+   "groups_by_variant_set": {
+    "('base', 'clean_twin', 'restyled')": 20,
+    "('base', 'clean_twin')": 40,
+    "('base',)": 12
+   },
+   "twin_spec_checks": {
+    "restyled_pairs": 20,
+    "restyled_spec_identical_except_theme": 20,
+    "clean_twin_pairs": 60,
+    "clean_twin_spec_diff_paths_median": 1,
+    "clean_twin_spec_diff_paths_max": 3,
+    "clean_twin_same_theme_as_base": 60
+   },
+   "domain_title_repeat_hist": {
+    "6": 3,
+    "8": 3,
+    "10": 1,
+    "3": 2,
+    "5": 2,
+    "4": 1
+   },
+   "layout": {
+    "n_base_audit_scenarios": 72,
+    "distinct_layouts_(domain,grid)": 72,
+    "layout_repeat_hist": {
+     "1": 72
+    },
+    "distinct_widget_titles_per_domain": {
+     "logistics": 80,
+     "manufacturing": 72,
+     "retail": 79
+    },
+    "n_widgets_hist": {
+     "8": 17,
+     "6": 29,
+     "7": 16,
+     "5": 4,
+     "4": 4,
+     "3": 2
+    },
+    "canvas_sizes": {
+     "(1600, 1000)": 72
+    },
+    "widget_kind_mix_distinct": 8,
+    "font_scale_values": {
+     "1.0": 41,
+     "1.05": 13,
+     "0.95": 18
+    }
+   }
+  },
+  "validation_records": {
+   "n_validation_files": 296,
+   "validation_passed": 296,
+   "validation_missing_for_tasks": [],
+   "validation_checks_per_task_hist": {
+    "10": 296
+   },
+   "validation_check_names_severity": {
+    "spec_valid": "error",
+    "image_integrity": "error",
+    "layout_legibility": "error",
+    "text_layer_rederivation": "error",
+    "pixel_rederivation": "error",
+    "evidence_sufficiency": "error",
+    "answer_format": "error",
+    "blind_safety": "error",
+    "meta_consistency": "warn",
+    "visual_dependence": "warn"
+   },
+   "validation_check_pass_counts": {
+    "answer_format|pass": 296,
+    "blind_safety|pass": 296,
+    "evidence_sufficiency|pass": 296,
+    "image_integrity|pass": 296,
+    "layout_legibility|pass": 296,
+    "meta_consistency|pass": 296,
+    "pixel_rederivation|pass": 296,
+    "spec_valid|pass": 296,
+    "text_layer_rederivation|pass": 296,
+    "visual_dependence|pass": 296
+   },
+   "n_error_severity_checks": 8,
+   "n_warn_severity_checks": 2,
+   "visual_dependence_check_details": {
+    "label 'mixed': nothing to confirm": 106,
+    "label 'text': nothing to confirm": 67,
+    "chart values are not printed anywhere in the text layer": 44,
+    "defect is only visible in colours / geometry: no text-layer ": 32,
+    "colour / status probe: no printed numbers can reveal it": 31,
+    "bar labels are consistent with all printed totals: only the ": 16
+   },
+   "manifest_rejected": 0,
+   "manifest_build_errors": 0,
+   "rejected_json_exists": false
+  },
+  "blind_pack": {
+   "blind_n_items": 296,
+   "blind_unique_ids": 296,
+   "blind_ids_match_tasks": true,
+   "blind_keys": [
+    "answer_kind",
+    "image",
+    "options",
+    "question",
+    "task_id"
+   ],
+   "blind_n_images": 193,
+   "blind_image_missing": [],
+   "blind_image_bytes_differ_from_dataset": 0,
+   "blind_question_leak_regex_hits": 0
+  },
+  "mutation": {
+   "n_mutants": 779,
+   "n_caught": 779,
+   "n_kinds": 32,
+   "n_by_mutation_keys": 32,
+   "survivors": [],
+   "baseline_rejected": [],
+   "sum_n_by_mutation": 779,
+   "sum_caught_by_mutation": 779,
+   "caught_by": {
+    "answer_format": 30,
+    "evidence_sufficiency": 12,
+    "image_integrity": 60,
+    "layout_legibility": 41,
+    "pixel_rederivation": 188,
+    "spec_valid": 334,
+    "text_layer_rederivation": 114
+   },
+   "kinds": {
+    "answer_swapped_with_other_task": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_clean_labelled_faulty": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_consistent_flag_flipped": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_faulty_labelled_clean": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_fault_type": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_fault_type_record_consistent": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_faulty_element": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_faulty_widget": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_widget_record_consistent": {
+     "caught": 30,
+     "n": 30
+    },
+    "blank_target_panel": {
+     "caught": 12,
+     "n": 12
+    },
+    "bool_flipped": {
+     "caught": 13,
+     "n": 13
+    },
+    "choice_wrong_option": {
+     "caught": 30,
+     "n": 30
+    },
+    "count_wrong": {
+     "caught": 28,
+     "n": 28
+    },
+    "duplicate_label": {
+     "caught": 12,
+     "n": 12
+    },
+    "duplicate_tied_probe": {
+     "caught": 12,
+     "n": 12
+    },
+    "fault_magnitude_below_threshold": {
+     "caught": 12,
+     "n": 12
+    },
+    "fault_record_changed": {
+     "caught": 30,
+     "n": 30
+    },
+    "fault_removed_from_image": {
+     "caught": 30,
+     "n": 30
+    },
+    "image_swapped_other_spec": {
+     "caught": 30,
+     "n": 30
+    },
+    "image_swapped_other_spec_hashfixed": {
+     "caught": 30,
+     "n": 30
+    },
+    "meta_text_tampered": {
+     "caught": 30,
+     "n": 30
+    },
+    "missed_fault[blank_panel]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[label_geometry_mismatch]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[legend_swap]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[status_threshold_mismatch]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[value_mismatch]": {
+     "caught": 12,
+     "n": 12
+    },
+    "number_wrong_beyond_tolerance": {
+     "caught": 30,
+     "n": 30
+    },
+    "pixel_tamper": {
+     "caught": 30,
+     "n": 30
+    },
+    "pixel_tamper_hashfixed": {
+     "caught": 30,
+     "n": 30
+    },
+    "question_title_renamed_nonexistent": {
+     "caught": 30,
+     "n": 30
+    },
+    "spec_tamper_after_render": {
+     "caught": 30,
+     "n": 30
+    },
+    "spec_tamper_after_render_hashfixed": {
+     "caught": 30,
+     "n": 30
+    }
+   },
+   "seed": 0,
+   "kind_families_collapsing_missed_fault": 28,
+   "sum_caught_by_values": 779
+  },
+  "repro_json": {
+   "identical": true,
+   "image_hash_mismatches": 0,
+   "n_images": 193,
+   "seed": 20261204,
+   "tasks_sha256_a": "941344de7089ea6f2f92441f7d3419140757e12adb341cf9313c00a2817947b0",
+   "tasks_sha256_b": "941344de7089ea6f2f92441f7d3419140757e12adb341cf9313c00a2817947b0"
+  },
+  "tasks_sha256_manifest": "941344de7089ea6f2f92441f7d3419140757e12adb341cf9313c00a2817947b0",
+  "human_review": {
+   "human_review_rows": 60,
+   "human_review_columns": [
+    "task_id",
+    "image_file",
+    "question",
+    "reference_answer",
+    "question_clear(y/n)",
+    "evidence_sufficient(y/n)",
+    "answer_correct(y/n)",
+    "notes",
+    "family",
+    "kind",
+    "variant",
+    "difficulty",
+    "visual_dependence"
+   ],
+   "human_review_nonempty_per_column": {
+    "task_id": 60,
+    "image_file": 60,
+    "question": 60,
+    "reference_answer": 60,
+    "question_clear(y/n)": 0,
+    "evidence_sufficient(y/n)": 0,
+    "answer_correct(y/n)": 0,
+    "notes": 0,
+    "family": 60,
+    "kind": 60,
+    "variant": 60,
+    "difficulty": 60,
+    "visual_dependence": 60
+   },
+   "human_review_dir_images": 60,
+   "completed_verdict_rows": 0
+  },
+  "crosstabs_standard_tier": {
+   "image_theme_counts": {
+    "light": 92,
+    "contrast": 88,
+    "dark": 7,
+    "warm": 6
+   },
+   "task_variant_x_theme": {
+    "base|contrast": 108,
+    "base|light": 108,
+    "clean_twin|contrast": 30,
+    "clean_twin|light": 30,
+    "restyled|contrast": 3,
+    "restyled|dark": 7,
+    "restyled|light": 4,
+    "restyled|warm": 6
+   },
+   "audit_theme_x_consistent": {
+    "contrast|faulty": 33,
+    "contrast|clean": 36,
+    "light|faulty": 34,
+    "light|clean": 36,
+    "dark|faulty": 7,
+    "dark|clean": 0,
+    "warm|faulty": 6,
+    "warm|clean": 0
+   },
+   "audit_complexity_x_consistent": {
+    "1|clean": 6,
+    "1|faulty": 0,
+    "2|faulty": 40,
+    "2|clean": 33,
+    "3|faulty": 40,
+    "3|clean": 33
+   },
+   "audit_domain_x_consistent": {
+    "manufacturing|faulty": 40,
+    "manufacturing|clean": 24,
+    "retail|faulty": 20,
+    "retail|clean": 24,
+    "logistics|faulty": 20,
+    "logistics|clean": 24
+   },
+   "restyled_twins_by_domain": {
+    "manufacturing": 20,
+    "retail": 0,
+    "logistics": 0
+   },
+   "probe_themes": {
+    "light": 72,
+    "contrast": 72
+   },
+   "probe_complexity": {
+    "1": 12,
+    "2": 66,
+    "3": 66
+   },
+   "cause": "dashguard/pipeline.py plan_groups: standard tier uses dom_i=i, theme_i=i+idx and restyle when i % 3 == 0 (restyle_every=round(1/0.34)=3) so restyle always lands on domain index 0; code comment says the frozen plan only uses 2 of the 4 themes"
+  }
+ },
+ "hard": {
+  "counts": {
+   "n_tasks": 151,
+   "unique_task_ids": 151,
+   "by_family": {
+    "probe": 48,
+    "audit": 103
+   },
+   "by_variant": {
+    "base": 96,
+    "clean_twin": 40,
+    "restyled": 15
+   },
+   "audit_clean": 48,
+   "audit_faulty": 55,
+   "n_unique_image_paths_referenced": 118,
+   "n_image_files_on_disk": 118,
+   "n_distinct_sha256": 118,
+   "n_groups": 48,
+   "n_probe_templates": 12,
+   "n_distinct_scenario_signatures": 48,
+   "n_distinct_domain_title_pairs": 12
+  },
+  "audit": {
+   "audit_by_fault_type_all": {
+    "blank_panel": 11,
+    "label_geometry_mismatch": 11,
+    "legend_swap": 11,
+    "none": 48,
+    "status_threshold_mismatch": 11,
+    "value_mismatch": 11
+   },
+   "audit_by_fault_type_x_variant": {
+    "blank_panel|base": 8,
+    "blank_panel|restyled": 3,
+    "label_geometry_mismatch|base": 8,
+    "label_geometry_mismatch|restyled": 3,
+    "legend_swap|base": 8,
+    "legend_swap|restyled": 3,
+    "none|base": 8,
+    "none|clean_twin": 40,
+    "status_threshold_mismatch|base": 8,
+    "status_threshold_mismatch|restyled": 3,
+    "value_mismatch|base": 8,
+    "value_mismatch|restyled": 3
+   },
+   "audit_by_domain": {
+    "logistics": 35,
+    "manufacturing": 36,
+    "retail": 32
+   },
+   "audit_by_theme": {
+    "contrast": 24,
+    "dark": 25,
+    "light": 26,
+    "warm": 28
+   },
+   "audit_by_complexity": {
+    "3": 103
+   },
+   "audit_by_difficulty": {
+    "3": 19,
+    "4": 27,
+    "5": 57
+   },
+   "audit_faulty_visual_only": 33,
+   "audit_faulty_by_type_visual": {
+    "label_geometry_mismatch": 11,
+    "status_threshold_mismatch": 11,
+    "legend_swap": 11
+   },
+   "audit_answer_vs_record_disagreements": 0
+  },
+  "probe": {
+   "probe_by_template": {
+    "bar_argmax": 8,
+    "bar_compare": 4,
+    "bar_read_value": 3,
+    "line_peak": 1,
+    "line_series_colour": 5,
+    "line_value_at": 5,
+    "read_kpi": 4,
+    "status_colour_of": 3,
+    "status_count": 5,
+    "table_argmax": 3,
+    "table_count_above": 3,
+    "table_lookup": 4
+   },
+   "bool_probe_answer_true": 2,
+   "bool_probe_n": 4,
+   "choice_probe_answer_position": {
+    "0": 5,
+    "7": 2,
+    "2": 6,
+    "3": 3,
+    "1": 3,
+    "5": 1
+   },
+   "blind_distinct_probe_question_texts": 48
+  },
+  "distributions_all_tasks": {
+   "by_domain": {
+    "logistics": 51,
+    "manufacturing": 52,
+    "retail": 48
+   },
+   "by_theme": {
+    "contrast": 36,
+    "dark": 37,
+    "light": 38,
+    "warm": 40
+   },
+   "by_complexity": {
+    "3": 151
+   },
+   "by_difficulty": {
+    "2": 9,
+    "3": 38,
+    "4": 42,
+    "5": 62
+   },
+   "by_answer_kind": {
+    "number": 16,
+    "audit": 103,
+    "bool": 4,
+    "choice": 20,
+    "count": 8
+   }
+  },
+  "images": {
+   "referenced_missing": [],
+   "orphan_files": [],
+   "sha256_mismatch_vs_render_meta": [],
+   "render_meta_missing": [],
+   "exact_duplicate_image_groups": [],
+   "image_dims": {
+    "1600x1000": 118
+   },
+   "png_info_keys_first50": {},
+   "tasks_per_image_hist": {
+    "1": 85,
+    "2": 33
+   },
+   "images_used_only_by_audits": 70,
+   "images_used_only_by_probes": 15,
+   "images_shared_audit_probe": 33,
+   "specs_on_disk": 118,
+   "render_meta_on_disk": 118
+  },
+  "near_duplicates": {
+   "faulty_vs_clean_twin_pixel_diff_fraction": {
+    "min": 7.6875e-05,
+    "median": 0.00045968749999999997,
+    "max": 0.066566875
+   },
+   "twin_pixel_diff_median_by_fault": {
+    "status_threshold_mismatch": 0.0003,
+    "label_geometry_mismatch": 0.0008,
+    "legend_swap": 0.0003,
+    "blank_panel": 0.0155,
+    "value_mismatch": 0.0003
+   },
+   "base_vs_restyled_pixel_diff_fraction": {
+    "n": 15,
+    "min": 0.37713,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "groups_by_variant_set": {
+    "('base',)": 8,
+    "('base', 'clean_twin')": 25,
+    "('base', 'clean_twin', 'restyled')": 15
+   },
+   "twin_spec_checks": {
+    "restyled_pairs": 15,
+    "restyled_spec_identical_except_theme": 15,
+    "clean_twin_pairs": 40,
+    "clean_twin_spec_diff_paths_median": 1,
+    "clean_twin_spec_diff_paths_max": 3,
+    "clean_twin_same_theme_as_base": 40
+   },
+   "domain_title_repeat_hist": {
+    "6": 2,
+    "8": 1,
+    "4": 4,
+    "5": 1,
+    "1": 1,
+    "2": 3
+   },
+   "layout": {
+    "n_base_audit_scenarios": 48,
+    "distinct_layouts_(domain,grid)": 44,
+    "layout_repeat_hist": {
+     "1": 40,
+     "2": 4
+    },
+    "distinct_widget_titles_per_domain": {
+     "retail": 71,
+     "manufacturing": 71,
+     "logistics": 65
+    },
+    "n_widgets_hist": {
+     "8": 48
+    },
+    "canvas_sizes": {
+     "(1600, 1000)": 48
+    },
+    "widget_kind_mix_distinct": 2,
+    "font_scale_values": {
+     "1.05": 8,
+     "1.0": 27,
+     "0.95": 13
+    }
+   }
+  },
+  "validation_records": {
+   "n_validation_files": 151,
+   "validation_passed": 151,
+   "validation_missing_for_tasks": [],
+   "validation_checks_per_task_hist": {
+    "10": 151
+   },
+   "validation_check_names_severity": {
+    "spec_valid": "error",
+    "image_integrity": "error",
+    "layout_legibility": "error",
+    "text_layer_rederivation": "error",
+    "pixel_rederivation": "error",
+    "evidence_sufficiency": "error",
+    "answer_format": "error",
+    "blind_safety": "error",
+    "meta_consistency": "warn",
+    "visual_dependence": "warn"
+   },
+   "validation_check_pass_counts": {
+    "answer_format|pass": 151,
+    "blind_safety|pass": 151,
+    "evidence_sufficiency|pass": 151,
+    "image_integrity|pass": 151,
+    "layout_legibility|pass": 151,
+    "meta_consistency|pass": 151,
+    "pixel_rederivation|pass": 151,
+    "spec_valid|pass": 151,
+    "text_layer_rederivation|pass": 151,
+    "visual_dependence|pass": 151
+   },
+   "n_error_severity_checks": 8,
+   "n_warn_severity_checks": 2,
+   "visual_dependence_check_details": {
+    "label 'mixed': nothing to confirm": 67,
+    "label 'text': nothing to confirm": 25,
+    "defect is only visible in colours / geometry: no text-layer ": 22,
+    "chart values are not printed anywhere in the text layer": 15,
+    "bar labels are consistent with all printed totals: only the ": 11,
+    "colour / status probe: no printed numbers can reveal it": 11
+   },
+   "manifest_rejected": 0,
+   "manifest_build_errors": 0,
+   "rejected_json_exists": false
+  },
+  "blind_pack": {
+   "blind_n_items": 151,
+   "blind_unique_ids": 151,
+   "blind_ids_match_tasks": true,
+   "blind_keys": [
+    "answer_kind",
+    "image",
+    "options",
+    "question",
+    "task_id"
+   ],
+   "blind_n_images": 118,
+   "blind_image_missing": [],
+   "blind_image_bytes_differ_from_dataset": 0,
+   "blind_question_leak_regex_hits": 0
+  },
+  "mutation": {
+   "n_mutants": 768,
+   "n_caught": 768,
+   "n_kinds": 34,
+   "n_by_mutation_keys": 34,
+   "survivors": [],
+   "baseline_rejected": [],
+   "sum_n_by_mutation": 768,
+   "sum_caught_by_mutation": 768,
+   "caught_by": {
+    "answer_format": 30,
+    "evidence_sufficiency": 54,
+    "image_integrity": 60,
+    "layout_legibility": 37,
+    "pixel_rederivation": 166,
+    "spec_valid": 336,
+    "text_layer_rederivation": 85
+   },
+   "kinds": {
+    "answer_swapped_with_other_task": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_clean_labelled_faulty": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_consistent_flag_flipped": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_faulty_labelled_clean": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_fault_type": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_fault_type_record_consistent": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_faulty_element": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_faulty_widget": {
+     "caught": 30,
+     "n": 30
+    },
+    "audit_wrong_widget_record_consistent": {
+     "caught": 30,
+     "n": 30
+    },
+    "blank_target_panel": {
+     "caught": 12,
+     "n": 12
+    },
+    "bool_flipped": {
+     "caught": 4,
+     "n": 4
+    },
+    "choice_wrong_option": {
+     "caught": 20,
+     "n": 20
+    },
+    "count_wrong": {
+     "caught": 8,
+     "n": 8
+    },
+    "duplicate_label": {
+     "caught": 12,
+     "n": 12
+    },
+    "duplicate_tied_probe": {
+     "caught": 12,
+     "n": 12
+    },
+    "fault_magnitude_below_threshold": {
+     "caught": 12,
+     "n": 12
+    },
+    "fault_record_changed": {
+     "caught": 30,
+     "n": 30
+    },
+    "fault_removed_from_image": {
+     "caught": 30,
+     "n": 30
+    },
+    "image_swapped_other_spec": {
+     "caught": 30,
+     "n": 30
+    },
+    "image_swapped_other_spec_hashfixed": {
+     "caught": 30,
+     "n": 30
+    },
+    "meta_text_tampered": {
+     "caught": 30,
+     "n": 30
+    },
+    "missed_fault[blank_panel]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[label_geometry_mismatch]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[legend_swap]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[status_threshold_mismatch]": {
+     "caught": 12,
+     "n": 12
+    },
+    "missed_fault[value_mismatch]": {
+     "caught": 12,
+     "n": 12
+    },
+    "number_wrong_beyond_tolerance": {
+     "caught": 16,
+     "n": 16
+    },
+    "pixel_tamper": {
+     "caught": 30,
+     "n": 30
+    },
+    "pixel_tamper_hashfixed": {
+     "caught": 30,
+     "n": 30
+    },
+    "probe_gap_below_tier_floor": {
+     "caught": 12,
+     "n": 12
+    },
+    "question_title_renamed_nonexistent": {
+     "caught": 30,
+     "n": 30
+    },
+    "spec_tamper_after_render": {
+     "caught": 30,
+     "n": 30
+    },
+    "spec_tamper_after_render_hashfixed": {
+     "caught": 30,
+     "n": 30
+    },
+    "status_value_on_threshold": {
+     "caught": 30,
+     "n": 30
+    }
+   },
+   "seed": 0,
+   "kind_families_collapsing_missed_fault": 30,
+   "sum_caught_by_values": 768
+  },
+  "repro_json": {
+   "identical": true,
+   "image_hash_mismatches": 0,
+   "n_images": 118,
+   "seed": 20261205,
+   "tasks_sha256_a": "55bc8f997eb1d1941102f29655bd75e8275d33a6d4fcbb655f121f790d0884a4",
+   "tasks_sha256_b": "55bc8f997eb1d1941102f29655bd75e8275d33a6d4fcbb655f121f790d0884a4",
+   "tier": "hard"
+  },
+  "tasks_sha256_manifest": "55bc8f997eb1d1941102f29655bd75e8275d33a6d4fcbb655f121f790d0884a4",
+  "human_review": {
+   "human_review_rows": 40,
+   "human_review_columns": [
+    "task_id",
+    "image_file",
+    "question",
+    "reference_answer",
+    "question_clear(y/n)",
+    "evidence_sufficient(y/n)",
+    "answer_correct(y/n)",
+    "notes",
+    "family",
+    "kind",
+    "variant",
+    "difficulty",
+    "visual_dependence"
+   ],
+   "human_review_nonempty_per_column": {
+    "task_id": 40,
+    "image_file": 40,
+    "question": 40,
+    "reference_answer": 40,
+    "question_clear(y/n)": 0,
+    "evidence_sufficient(y/n)": 0,
+    "answer_correct(y/n)": 0,
+    "notes": 0,
+    "family": 40,
+    "kind": 40,
+    "variant": 40,
+    "difficulty": 40,
+    "visual_dependence": 40
+   },
+   "human_review_dir_images": 40,
+   "completed_verdict_rows": 0
+  },
+  "crosstabs_hard_tier": {
+   "image_theme_counts": {
+    "warm": 34,
+    "light": 30,
+    "dark": 27,
+    "contrast": 27
+   },
+   "complexity": {
+    "3": 151
+   },
+   "audit_theme_x_consistent": "balanced (12-16 per cell)",
+   "restyled_twins_by_domain": {
+    "manufacturing": 6,
+    "logistics": 6,
+    "retail": 3
+   }
+  }
+ },
+ "visual_dependence_labels": {
+  "full": {
+   "audit": {
+    "mixed": 88,
+    "visual": 48,
+    "text": 16
+   },
+   "probe": {
+    "visual": 75,
+    "text": 51,
+    "mixed": 18
+   },
+   "total": {
+    "visual": 123,
+    "mixed": 106,
+    "text": 67
+   }
+  },
+  "hard": {
+   "audit": {
+    "mixed": 59,
+    "visual": 33,
+    "text": 11
+   },
+   "probe": {
+    "visual": 26,
+    "text": 14,
+    "mixed": 8
+   },
+   "total": {
+    "visual": 59,
+    "mixed": 67,
+    "text": 25
+   }
+  }
+ },
+ "totals": {
+  "tasks": 447,
+  "unique_images": 311,
+  "cross_run_shared_image_sha256": 0,
+  "distinct_image_sha256_across_runs": 311,
+  "mutants": 1547,
+  "mutants_caught": 1547
+ },
+ "independent_rebuild_in_scratch": {
+  "method": "copied dashguard/ to scratch, ran `python3 -B -m dashguard build`, compared to frozen runs/*/dataset",
+  "standard_seed20261204": {
+   "tasks_jsonl_byte_identical": true,
+   "images_byte_identical": "193/193",
+   "specs_render_meta_validation_blind_byte_identical": true,
+   "manifest_identical": true,
+   "wall_s_workers8_loaded_machine": 58.2,
+   "cpu_user_s_workers8": 243.6,
+   "wall_s_workers1": 116.7,
+   "cpu_user_s_workers1": 111.6
+  },
+  "hard_seed20261205": {
+   "tasks_jsonl_byte_identical": true,
+   "images_byte_identical": "118/118",
+   "all_other_artefacts_identical": true,
+   "wall_s_workers8": 16.1,
+   "cpu_user_s": 93.4
+  },
+  "fresh_seed_777_standard": {
+   "tasks": 296,
+   "rejected": 0,
+   "unique_images": 184,
+   "wall_s_workers8": 27.6
+  },
+  "mutation_rerun_standard_current_code": {
+   "identical_to_frozen_validation_mutation_json": true,
+   "n_mutants": 779,
+   "n_caught": 779,
+   "serial_wall_s": 146.7
+  },
+  "mutation_rerun_hard_current_code": {
+   "identical_to_frozen_validation_mutation_json": true,
+   "n_mutants": 768,
+   "n_caught": 768,
+   "serial_wall_s": 113.0
+  }
+ },
+ "tests_static": {
+  "test_files": 44,
+  "def_test_lines": 540,
+  "parametrize_decorators": 46,
+  "pytest_collect_only_count": 859,
+  "collected_by_dir": {
+   "eval": 274,
+   "render": 39,
+   "report": 142,
+   "scenario": 90,
+   "tasks": 141,
+   "tiers": 30,
+   "validate": 143
+  },
+  "note": "collect-only on a scratch copy of tests/; pass/fail not run (lead runs the suite)"
+ },
+ "text_layer_and_question_only_from_metrics_json": {
+  "note": "read from runs/full/results/*/metrics.json (not recomputed); used only to test requirement (a) wording",
+  "standard_text_layer_by_visual_dependence_all_tasks": {
+   "haiku": {
+    "visual": "26/123",
+    "mixed": "105/106",
+    "text": "62/67"
+   },
+   "sonnet": {
+    "visual": "42/123",
+    "mixed": "75/106",
+    "text": "67/67"
+   }
+  },
+  "standard_question_only_by_visual_dependence_all_tasks": {
+   "haiku": {
+    "visual": "22/123",
+    "mixed": "25/106",
+    "text": "10/67"
+   },
+   "sonnet": {
+    "visual": "18/123",
+    "mixed": "38/106",
+    "text": "7/67"
+   }
+  },
+  "standard_text_layer_by_fault_type_audits": {
+   "haiku": {
+    "blank_panel": "15/16",
+    "label_geometry_mismatch": "0/16",
+    "legend_swap": "0/16",
+    "status_threshold_mismatch": "0/16",
+    "value_mismatch": "16/16",
+    "none": "72/72"
+   },
+   "sonnet": {
+    "blank_panel": "16/16",
+    "label_geometry_mismatch": "0/16",
+    "legend_swap": "0/16",
+    "status_threshold_mismatch": "7/16",
+    "value_mismatch": "16/16",
+    "none": "41/72"
+   }
+  },
+  "standard_text_layer_probe_types_sonnet": {
+   "read_kpi": "10/10",
+   "table_lookup": "14/14",
+   "table_argmax": "12/12",
+   "table_count_above": "15/15",
+   "status_colour_of": "5/5",
+   "status_count": "13/13",
+   "bar_argmax": "7/13",
+   "bar_compare": "10/13",
+   "bar_read_value": "9/18",
+   "line_peak": "0/6",
+   "line_series_colour": "4/10",
+   "line_value_at": "5/15"
+  },
+  "bar_compare_bool_answers_false_vs_true_standard": "9 False / 4 True (69% False)"
+ },
+ "model_run_integrity_observations": {
+  "api_error_k_all_reported_runs": 0,
+  "parse_failures": {
+   "full gemini-2.5-flash image": 2,
+   "full gemini-3.1-flash-lite image": 3,
+   "hard gemini-3.1-flash-lite image": 3
+  },
+  "flash_lite_clean_false_alarms_parsed_vs_metric": {
+   "parsed consistent=false": 69,
+   "metrics clean_false_positive_rate k": 72,
+   "explanation": "3 truncated JSON replies whose raw text starts with \"consistent\": false counted as not-consistent"
+  },
+  "sonnet_no_image_reruns": {
+   "text_layer": {
+    "first_pass_rows": 180,
+    "rerun_rows_2026-12-05T20:25-20:29Z": 116
+   },
+   "question_only": {
+    "first_pass_rows": 142,
+    "rerun_rows_2026-12-05T20:29-20:33Z": 154
+   }
+  },
+  "image_sha256_in_responses_match_blind_pack": "all 2664 (full) + 1208 (hard) image-condition rows, incl. baseline rows",
+  "claude_cli_input_tokens_max": 14612,
+  "claude_cli_input_tokens_median": 7523
+ },
+ "static_claims": {
+  "docker_base_image": "python:3.11-slim",
+  "docker_user_directive": "none (non-root only via docker run --user)",
+  "docker_cmd": "make demo (build --smoke, mutation, baselines, mock eval, report; no pytest)",
+  "demo_dataset": "51 tasks, 34 images (runs/demo)",
+  "dependency_pins": "none (>=) in pyproject.toml; frozen dataset built with python 3.13.9, matplotlib 3.10.6, numpy 2.3.5, pydantic 2.12.4",
+  "pep701_nested_fstring_scan": "0 findings in 124 .py files (heuristic tokenizer scan; no python3.11 available)"
+ }
+}

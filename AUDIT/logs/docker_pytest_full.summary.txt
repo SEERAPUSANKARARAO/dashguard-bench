@@ -1,0 +1,6 @@
+in-image pytest (dashguard:final rebuilt with httpx), counted from the progress lines of docker_pytest_full.txt
+tests run: 864  passed: 861  failed: 3  skipped: 0  errors: 0
+failed tests:
+   tests/render/test_meta.py::test_no_text_text_overlap
+   tests/render/test_sweep.py::test_sweep_no_overlap_nothing_outside_canvas_or_panel
+   tests/validate/test_helpers.py::test_line_points_and_end_label_colours

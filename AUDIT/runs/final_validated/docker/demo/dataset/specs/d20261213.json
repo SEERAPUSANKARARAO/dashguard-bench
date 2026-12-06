@@ -1,0 +1,447 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261213",
+ "seed": 20261213,
+ "domain": "retail",
+ "title": "Retail Performance Overview",
+ "subtitle": "Capital District | Jun 2025 - Mar 2026 | Updated 12 Mar 2026 14:05",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 0.95,
+  "style_seed": 6489
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "orders",
+   "name": "Orders placed",
+   "unit": "orders",
+   "value": 95658.0
+  },
+  {
+   "id": "cancelled",
+   "name": "Cancelled orders",
+   "unit": "orders",
+   "value": 4544.0
+  },
+  {
+   "id": "promos",
+   "name": "Active promotions",
+   "unit": "promos",
+   "value": 15.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Orders by store",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "orders",
+    "content_also_in": [
+     "w2",
+     "w6"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Riverside",
+    "Airport",
+    "Harbor Mall",
+    "Westfield",
+    "Hilltop"
+   ],
+   "drawn_values": [
+    34589.0,
+    20148.0,
+    15862.0,
+    13227.0,
+    11832.0
+   ],
+   "printed_labels": [
+    "34,589",
+    "20,148",
+    "15,862",
+    "13,227",
+    "11,832"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Orders",
+   "unit": "orders",
+   "y_max": 40000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0
+   ],
+   "horizontal": false,
+   "metric_id": "orders",
+   "annotation_text": "Period total: 95,658 orders",
+   "color_key": "s3"
+  },
+  {
+   "id": "w2",
+   "title": "Orders placed",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "orders",
+   "value": 95658.0,
+   "unit": "orders",
+   "printed_text": "95,658",
+   "caption": "Period total",
+   "delta_text": "+7.7% vs prior month"
+  },
+  {
+   "id": "w3",
+   "title": "Active promotions",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "promos",
+   "value": 15.0,
+   "unit": "promos",
+   "printed_text": "15",
+   "caption": "Latest reading",
+   "delta_text": "-0.7% vs prior month"
+  },
+  {
+   "id": "w4",
+   "title": "Category return rate alerts",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "return_rate",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Apparel",
+     "value": 10.1,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Toys",
+     "value": 9.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Sports",
+     "value": 3.8,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Footwear",
+     "value": 6.5,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-9% | red ALERT > 9%"
+  },
+  {
+   "id": "w5",
+   "title": "Cancellations trend by daypart",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "cancelled",
+    "content_also_in": [
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar"
+   ],
+   "series": [
+    {
+     "name": "Morning",
+     "color_key": "s1",
+     "drawn_values": [
+      109.0,
+      102.0,
+      109.0,
+      117.0,
+      118.0,
+      115.0,
+      116.0,
+      126.0,
+      136.0,
+      125.0
+     ]
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s4",
+     "drawn_values": [
+      223.0,
+      204.0,
+      185.0,
+      210.0,
+      192.0,
+      176.0,
+      169.0,
+      178.0,
+      183.0,
+      154.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s2",
+     "drawn_values": [
+      185.0,
+      178.0,
+      148.0,
+      176.0,
+      157.0,
+      148.0,
+      125.0,
+      133.0,
+      133.0,
+      114.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Morning",
+     "color_key": "s1"
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s4"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s2"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Cancellations (orders)",
+   "unit": "orders",
+   "y_min": 0.0,
+   "y_max": 250.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0
+   ],
+   "annotation_text": null,
+   "metric_id": "cancelled"
+  },
+  {
+   "id": "w6",
+   "title": "Region breakdown",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "orders",
+     "cancelled"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Orders",
+    "Cancelled",
+    "Cancel rate (%)"
+   ],
+   "row_labels": [
+    "North",
+    "South",
+    "West",
+    "Coastal",
+    "Metro",
+    "Total"
+   ],
+   "cells": [
+    [
+     "36,666",
+     "2,221",
+     "6.1"
+    ],
+    [
+     "13,160",
+     "555",
+     "4.2"
+    ],
+    [
+     "16,921",
+     "804",
+     "4.8"
+    ],
+    [
+     "19,056",
+     "631",
+     "3.3"
+    ],
+    [
+     "9,855",
+     "333",
+     "3.4"
+    ],
+    [
+     "95,658",
+     "4,544",
+     "4.8"
+    ]
+   ],
+   "cell_values": [
+    [
+     36666.0,
+     2221.0,
+     6.1
+    ],
+    [
+     13160.0,
+     555.0,
+     4.2
+    ],
+    [
+     16921.0,
+     804.0,
+     4.8
+    ],
+    [
+     19056.0,
+     631.0,
+     3.3
+    ],
+    [
+     9855.0,
+     333.0,
+     3.4
+    ],
+    [
+     95658.0,
+     4544.0,
+     4.8
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "orders",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:0",
+     "value": 95658.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 95658.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 95658.0,
+     "text_template": "Period total: {v} orders",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+pip: pip 25.3 from /home/sankararao.seerapu/anaconda3/lib/python3.13/site-packages/pip (python 3.13)
+fastapi==0.138.2
+google-api-core==2.30.3
+google-auth==2.53.0
+googleapis-common-protos==1.75.0
+httpx @ file:///home/task_176044729083783/conda-bld/httpx_1760447344657/work
+httpx-sse==0.4.3
+httpx2==2.12.0
+matplotlib==3.10.6
+matplotlib-inline @ file:///home/task_176277917228657/conda-bld/matplotlib-inline_1762779187253/work
+numpy @ file:///home/task_176397996305634/conda-bld/numpy_and_numpy_base_1763980680623/work/dist/numpy-2.3.5-cp313-cp313-linux_x86_64.whl#sha256=78c581a960868ba31a535f8c54fa0be861dd2d9db1419e7218ace9db5377e772
+numpydoc @ file:///croot/numpydoc_1750958631691/work
+openai==3.8.0
+pillow @ file:///home/task_176252756300243/conda-bld/pillow_1762528238732/work
+pydantic @ file:///home/task_176408303339170/conda-bld/pydantic_1764083529211/work
+pydantic-settings @ file:///home/task_176416496069032/conda-bld/pydantic-settings_1764165165402/work
+pydantic_core @ file:///home/task_176400924785639/conda-bld/pydantic-core_1764009747660/work
+pytest @ file:///home/task_175812502822361/conda-bld/pytest_1758125086457/work
+pytest-cov==7.1.0
+streamlit @ file:///home/task_176182615087229/conda-bld/streamlit-split_1761826254637/work/streamlit
+uvicorn==0.48.0
