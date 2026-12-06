@@ -1,6 +1,9 @@
 """PPTX -> PDF without LibreOffice: render the deck to HTML (python-pptx + lxml), then print it with Chrome.
 
-    python3 deck/render_pdf.py deck/DashGuard_Bench_Submission.pptx deck/DashGuard_Bench_Submission.pdf
+    python3 deck/render_pdf.py deck/DashGuard_Bench_Submission.pptx deck/DashGuard_Bench_Submission.pdf [--lossless]
+
+Pictures are resampled to about 310 dpi for their on-slide size and opaque ones stored as JPEG (quality 90), which brings
+the 19-slide deck from about 7.5 MB to about 3 MB; --lossless embeds the PPTX pictures unchanged. Text is not affected.
 
 This is an approximation of PowerPoint, used because LibreOffice was not available. Geometry is exact (inches), and
 text uses Liberation Sans/Mono, which are metric-compatible with Arial/Courier New, so line breaks match. Charts and
@@ -178,6 +181,42 @@ def geom_css(sh, w, h):
     return name, extra
 
 
+COMPACT_IMAGES = True   # --lossless on the command line turns this off
+TARGET_DPI = 310        # resolution kept for the size a picture is shown at (never upscaled; screenshots stay native)
+JPEG_QUALITY = 90
+
+
+def shrink_image(blob, mime, w_in, h_in):
+    """Smaller embedded picture: resample to TARGET_DPI for its on-slide size, JPEG for opaque pictures.
+
+    Pictures with transparency stay PNG (resized only). Returns the original bytes when the result is not smaller.
+    Text and fonts are untouched, so the PDF text stays selectable; only the screenshots and cover photo change.
+    """
+    import io
+
+    from PIL import Image
+
+    try:
+        im = Image.open(io.BytesIO(blob))
+        im.load()
+    except Exception:
+        return blob, mime
+    nw, nh = int(round(w_in * TARGET_DPI)), int(round(h_in * TARGET_DPI))
+    if nw < im.width and nh < im.height:
+        im = im.resize((max(nw, 1), max(nh, 1)), Image.LANCZOS)
+    has_alpha = im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info)
+    if has_alpha and im.convert("RGBA").getchannel("A").getextrema()[0] == 255:
+        has_alpha = False  # an alpha channel that is fully opaque carries no information
+    buf = io.BytesIO()
+    if has_alpha:
+        im.convert("RGBA").save(buf, "PNG", optimize=True)
+        out, out_mime = buf.getvalue(), "image/png"
+    else:
+        im.convert("RGB").save(buf, "JPEG", quality=JPEG_QUALITY, optimize=True, subsampling=0)
+        out, out_mime = buf.getvalue(), "image/jpeg"
+    return (out, out_mime) if len(out) < len(blob) else (blob, mime)
+
+
 def shape_html(sh):
     x, y, w, h = inch(sh.left), inch(sh.top), inch(sh.width), inch(sh.height)
     base = f"position:absolute;left:{x:.4f}in;top:{y:.4f}in;width:{w:.4f}in;height:{h:.4f}in;box-sizing:border-box;"
@@ -190,8 +229,9 @@ def shape_html(sh):
     kind = sh.shape_type
     out = ""
     if kind == 13:  # picture
-        blob = sh.image.blob
-        mime = sh.image.content_type
+        blob, mime = sh.image.blob, sh.image.content_type
+        if COMPACT_IMAGES:
+            blob, mime = shrink_image(blob, mime, w, h)
         uri = f"data:{mime};base64,{base64.b64encode(blob).decode()}"
         crop = ""
         out = f'<img src="{uri}" style="{base}object-fit:fill;">'
@@ -323,4 +363,7 @@ def to_pdf(pptx, pdf):
 
 
 if __name__ == "__main__":
-    to_pdf(sys.argv[1], sys.argv[2])
+    args = [a for a in sys.argv[1:] if a != "--lossless"]
+    if len(args) != len(sys.argv) - 1:
+        COMPACT_IMAGES = False
+    to_pdf(args[0], args[1])
