@@ -2,6 +2,8 @@
 
 > **Update, 6 Dec 2026 (late evening):** at the team's request the former slide 19 ("Evidence mapped to the judging criteria", including its "still to do" strip) was removed. The final deck has 19 slides: slides 1 to 18 are unchanged and the Thank-you slide, formerly slide 20, is now slide 19. References below to "slide 19" and to a 20-slide deck describe the state at audit time.
 
+> **Update, 6 Dec 2026 (late evening), slide 18:** at the team's request slide 18 is now limits-only, titled "Scope and limits, with next steps" (three cards: scope today, evaluation protocol, validation status; all earlier limits kept with the same numbers). The "Documented fixes" and "Integrity rules" cards were removed from the deck; the fixes stay logged in `docs/TECHNICAL_EXPLANATION.md`, `AUDIT/` and on slide 13, and the integrity rules in `docs/DECLARATIONS.md`.
+
 Deck: `deck/DashGuard_Bench_Innodata_Final.pptx`. Every quantitative or evidential claim on the slides, the evidence that supports it, and its status.
 
 Status: **V** verified directly from raw artefacts or by a run in this review; **V-scope** verified, but only within the scope stated on the slide; **EXT** external source, verified from the page text on 2026-12-06; **TEAM** pending a human action (not claimed as done); **NV** not verifiable now, and worded so that the slide does not depend on it.

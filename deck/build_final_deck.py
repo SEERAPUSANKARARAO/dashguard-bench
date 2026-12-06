@@ -930,41 +930,36 @@ notes(s, "Probe questions ask for one reading (a bar value, the line peak, a tab
          "The three non-Claude models read almost as well as Claude but flag a fault on nearly every clean dashboard, which is why their audit accuracy is 5 to 27%. "
          "Per-fault scores for these models partly reflect a bias to one fault label. They were run once with the default prompt, so this describes the protocol, not a ranking of model families.")
 
-# ----------------------------------------------------------------------------- 18. Limits and fixes
+# ----------------------------------------------------------------------------- 18. Scope, limits and next steps
 s = clone_content_slide(prs, proto)
-new_heading(s, "Honest limits and documented fixes")
+new_heading(s, "Scope and limits, with next steps")
 pw = 2.95
-card(s, 0.44, 1.28, pw, 3.0, "Limits", [
-    "Synthetic, static images; transfer to real dashboards is not tested.",
-    "Six models, one attempt, default prompt; Gemini and Llama rows are image-only; routes differ.",
-    "Sonnet and Opus cannot be ranked (ceiling).",
-    "Printed-text answers are checked against the renderer’s record, not OCR.",
-    "Standard tier: 2 of 4 base themes; 120 scenarios behind 447 tasks.",
-    "Claude isolation is by construction, not proven.",
-    "Unfinished runs (Llama hard, Mistral, Groq) not reported; human review: " + REVIEW_SHORT + ".",
-    "In Docker 861 of 864 tests pass; 3 text-geometry tests are FreeType-sensitive (data unaffected).",
-], bullets=True, bsize=8.5, tsize=12)
-card(s, 0.44 + pw + 0.135, 1.28, pw, 3.0, "Documented fixes", [
-    "Two no-image Sonnet runs lost 270 tasks to a network failure that scoring counted as wrong (first-pass 37.2% and 9.5%). An error-rate check caught it; exactly those tasks were re-run (62.2% and 21.3%).",
-    "Validation found three defects in our own generator and tests; all fixed in code.",
-    "The 6 Dec audit found no blocking issue; it fixed legend-swap scoring (headline accuracy unchanged in all 23 re-scored runs) and Console hints.",
-], bullets=True, bsize=8.5, tsize=12, accent=ORANGE)
-card(s, 0.44 + 2 * (pw + 0.135), 1.28, pw, 3.0, "Integrity rules", [
-    "No task, image or answer was edited by hand.",
-    "Mock runs never appear in any reported table.",
-    "No LLM judges any answer.",
-    "Evaluated models see only the blind pack.",
-    "Every run records model id, prompt hash and image hash; the report flags any run with failed calls.",
+_HR = (f"Review sheets for {REVIEW_TOTAL} tasks are prepared; {REVIEW_SHORT}. Human sign-off is the next validation step."
+       if REVIEW_DONE == 0 else f"Human review: {REVIEW_SHORT}.")
+card(s, 0.44, 1.28, pw, 3.0, "Scope today", [
+    "Synthetic, static dashboards give a controlled instrument; transfer to real dashboard screenshots is the natural next test.",
+    "3 domains and 5 fault types; 120 scenarios behind 447 tasks. The standard tier uses 2 of 4 base themes, so more themes are the easiest way to widen it.",
+    "Printed-text answers are checked against the renderer’s own record, not OCR; an OCR cross-check is a next step.",
+], bullets=True, bsize=9.5, tsize=12)
+card(s, 0.44 + pw + 0.135, 1.28, pw, 3.0, "Evaluation protocol", [
+    "Six models, one attempt each, default prompt. Routes differ in temperature and token limit, so rows compare set-ups, not model families.",
+    "Gemini and Llama rows are image-only. Unfinished runs (Llama hard, Mistral, Groq) are left out, so every reported number comes from a complete run.",
+    "Sonnet and Opus both score 447 of 447: the benchmark cleanly separates strong auditors from weak ones; ranking the very top needs finer validators.",
+], bullets=True, bsize=9.5, tsize=12, accent=ORANGE)
+card(s, 0.44 + 2 * (pw + 0.135), 1.28, pw, 3.0, "Validation status", [
+    "Claude runs use a fresh folder holding only the image: isolation by construction, not independently proven.",
+    _HR,
+    "In the Docker image 861 of 864 tests pass; 3 text-geometry tests are FreeType-sensitive, and the data built there is unaffected.",
 ], bullets=True, bsize=9.5, tsize=12)
 box = rect(s, 0.44, 4.4, XW, 0.66, BLUE)
-shape_text(box, [P(("A measuring instrument with known limits: ", "m", WHITE),
+shape_text(box, [P(("A measuring instrument that states its range: ", "m", WHITE),
                    ("it certifies the faults a pixel validator can verify, and it reports what it could not finish or could not separate.", "r", WHITE),
                    size=10.5, line=1.08)], anchor="m", margins=(0.18, 0.05, 0.15, 0.05))
-footnote(s, "Logged in docs/DECLARATIONS.md and docs/TECHNICAL_EXPLANATION.md.")
+footnote(s, "Limits and fixes are logged in docs/TECHNICAL_EXPLANATION.md; every tool and model in docs/DECLARATIONS.md.")
 page_no(s, 18)
-notes(s, "Everything used is declared. No model generates, edits or checks any image, question or answer. The Sonnet data error is the kind of failure a benchmark must catch in itself: "
-         "failed calls were being scored as wrong answers, so we added an error-rate and coverage check to the report and the Console, re-ran only the failed tasks with identical settings, "
-         "and corrected every figure and document.")
+notes(s, "Scope and limits, stated as what the benchmark covers today and what comes next. Backup for questions: two no-image Sonnet runs had lost 270 tasks to a network failure that scoring counted as wrong "
+         "(first pass 37.2% and 9.5%); an error-rate check caught it, exactly those tasks were re-run with identical settings (62.2% and 21.3%) and every figure and document was corrected. "
+         "Validation also found three defects in our own generator and tests, all fixed in code. Everything used is declared in docs/DECLARATIONS.md.")
 
 # (The former slide 19, "Evidence mapped to the judging criteria", was removed at the team's request on 6 Dec 2026.)
 
